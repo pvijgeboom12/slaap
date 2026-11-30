@@ -1,7 +1,7 @@
 # Homepage in phase 1. English texts from Annick (Website texts SLAAP2027 – English, 24 November 2026; changes 27 November 2026).
 # Codes in curly brackets are filled in from the congress settings: {congresdatum}, {locatie}, {opening_abstracts}, {deadline_symposia}
 seo:
-  titel: Dutch Sleep Congress
+  titel: Slaapcongres Nederland
   omschrijving: SLAAP2027, the biennial congress for professionals in sleep science and sleep medicine. 11 and 12 November 2027 at NH Conference Centre Koningshof, Veldhoven, the Netherlands.
 hero:
   kicker: Slaapcongres Nederland
