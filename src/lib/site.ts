@@ -10,13 +10,19 @@ export const site = {
    * 2 = volledige site. Zet hier 2 en verplaats de pagina's uit src/pages/_later/ terug (zie docs/fase-2.md).
    */
   fase: 1 as 1 | 2,
+  /**
+   * Pagina Symposium indienen. false = pagina niet gebouwd (staat in src/pages/_later/),
+   * knoppen gaan naar het blok Call for Symposia op de homepage (besluit Pieter 30 nov: eerst Home, Locatie en Contact live).
+   * Op true zetten en de twee pagina's terugzetten zodra de symposiumpagina is goedgekeurd.
+   */
+  symposiumPagina: false,
   url: 'https://slaapcongres.nl',
   /**
    * Livegang-schakelaar. false = elke pagina krijgt noindex (meta-tag én X-Robots-Tag-header).
    * Bij livegang op true zetten; verder hoeft er niets te veranderen.
    * Previews op *.workers.dev blijven altijd noindex (zie astro.config.mjs).
    */
-  indexable: false,
+  indexable: true,
   /** Cloudflare Web Analytics-token (cookieloos). Leeg = geen analytics. */
   cfAnalyticsToken: '',
   /**

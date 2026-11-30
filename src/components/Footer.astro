@@ -1,5 +1,5 @@
 ---
-import { path, type Lang } from '../i18n/routes';
+import { cfsPath, path, type Lang } from '../i18n/routes';
 import { settings, congresdatum } from '../lib/content';
 import { site } from '../lib/site';
 
@@ -48,7 +48,9 @@ const fase1 = site.fase === 1;
 const plaats = [s.congres?.locatie_kort || s.congres?.locatie, s.congres?.plaats].filter(Boolean).join(', ');
 const quick = fase1
   ? [
-      { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },
+      site.symposiumPagina
+        ? { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' }
+        : { href: cfsPath(lang, false), label: 'Call for Symposia' },
       { href: path(lang, 'locatie'), label: lang === 'nl' ? 'Locatie' : 'Venue' },
       { href: path(lang, 'contact'), label: lang === 'nl' ? 'Contact' : 'Contact' },
     ]
