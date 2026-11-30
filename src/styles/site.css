@@ -95,13 +95,3 @@ a:hover{color:#0E3F63}
 
 /* Alleen voor schermlezers (o.a. de h1 op de homepage; het logo staat al in de header). */
 .sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
-
-/* Hero homepage fase 1 (30 nov, ontwerp Pieter): donkere kaart, kicker, tagline als kop, save the date rechts. Geen groot logo. */
-.hero-sec{padding-top:clamp(24px,4vw,48px);padding-bottom:clamp(24px,4vw,48px)}
-.hero-card{background:#1D2142;color:#E9EAF4;border-radius:24px;padding:clamp(24px,5vw,72px);display:grid;grid-template-columns:1fr;gap:clamp(28px,4vw,64px);align-items:center}
-@media (min-width:900px){.hero-card{grid-template-columns:minmax(0,1.35fr) minmax(0,1fr)}}
-.hero-text{display:flex;flex-direction:column;gap:clamp(18px,2.4vw,28px)}
-.hero-kicker{font-size:clamp(13px,1.2vw,15px);font-weight:700;letter-spacing:clamp(0.12em,0.6vw,0.22em);text-transform:uppercase;color:#6EC3EE}
-.site h1.hero-title{font-size:clamp(28px,3.4vw,46px);font-weight:600;font-stretch:100%;letter-spacing:-0.005em;line-height:1.2;color:#FFFFFF;max-width:18em}
-.hero-date{display:flex;flex-direction:column;gap:20px;width:100%;max-width:460px;justify-self:end;background:#232857}
-.hero-card :focus-visible{outline-color:#6EC3EE}
