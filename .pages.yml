@@ -1,0 +1,1163 @@
+# Pages CMS-configuratie voor slaapcongres.nl (SLAAP2027), fase 1 (save the date)
+# Beheer: https://app.pagescms.org  (inloggen met GitHub, repo pvijgeboom12/slaap)
+# Elke opslag is een commit. Op main gaat de wijziging na 2 à 4 minuten live via Cloudflare.
+# Let op: Pages CMS bewaart alleen velden die hieronder staan. Voeg je een veld toe aan een
+# content-bestand, zet het dan ook hier. Controle: python3 scripts/check-pages-yml.py
+# De configuratie voor de volledige site (fase 2) staat klaar in docs/pages-fase-2.yml.
+
+media:
+  - name: downloads
+    label: Downloads (PDF)
+    input: public/downloads
+    output: /downloads
+    categories: [document]
+    rename: safe
+
+content:
+  - name: instellingen
+    label: Instellingen congres
+    type: file
+    path: src/content/settings.yml
+    format: yaml
+    fields:
+      - name: congres
+        label: Congres
+        type: object
+        fields:
+          - { name: naam, label: Naam congres, type: string, required: true }
+          - name: ondertitel
+            label: Ondertitel
+            type: object
+            fields:
+              - { name: nl, label: Nederlands, type: string }
+              - { name: en, label: Engels, type: string }
+          - { name: startdatum, label: Eerste congresdag, type: date, required: true }
+          - { name: einddatum, label: Laatste congresdag, type: date, required: true }
+          - { name: locatie, label: Locatie, type: string, required: true }
+          - { name: locatie_kort, label: Locatie (kort), type: string }
+          - { name: locatie_volledig, label: Locatie (volledige naam), type: string }
+          - { name: adres, label: Straat en huisnummer, type: string }
+          - { name: postcode, label: Postcode, type: string }
+          - { name: plaats, label: Plaats, type: string }
+          - { name: verwachte_deelnemers, label: Verwacht aantal deelnemers, type: number }
+      - name: registratie
+        label: Registratie
+        type: object
+        fields:
+          - &status
+            name: status
+            label: Status
+            description: "Binnenkort = openingsdatum tonen. Open = knoppen naar het platform van JCC. Gesloten = korte melding."
+            type: select
+            required: true
+            options:
+              values:
+                - { value: binnenkort, label: Binnenkort }
+                - { value: open, label: Open }
+                - { value: gesloten, label: Gesloten }
+          - { name: opent_op, label: Registratie opent op, type: date }
+          - { name: vroegboek_tot, label: Vroegboektarief tot en met, type: date }
+          - { name: link_individueel, label: Link registratieplatform (individueel), type: string }
+          - { name: link_groep, label: Link groepsregistratie, type: string }
+          - { name: link_dinerticket, label: Link ticket congresdiner, type: string }
+          - &melding_binnenkort
+            name: melding_binnenkort
+            label: Tekst bij status binnenkort
+            type: object
+            fields:
+              - { name: nl, label: Nederlands, type: string }
+              - { name: en, label: Engels, type: string }
+          - &melding_gesloten
+            name: melding_gesloten
+            label: Tekst bij status gesloten
+            type: object
+            fields:
+              - { name: nl, label: Nederlands, type: string }
+              - { name: en, label: Engels, type: string }
+      - name: abstracts
+        label: Abstracts
+        type: object
+        fields:
+          - *status
+          - { name: opent_op, label: Indienen kan vanaf, type: date }
+          - { name: deadline_abstracts, label: Deadline abstracts, type: date }
+          - { name: deadline_symposia, label: Deadline symposiumvoorstellen, type: date }
+          - { name: bericht_acceptatie, label: Bericht over acceptatie, type: date }
+          - { name: link_abstract, label: Link abstractplatform, type: string }
+          - { name: link_symposium, label: Link symposiumvoorstel, type: string }
+          - *melding_binnenkort
+          - *melding_gesloten
+      - name: downloads
+        label: Downloads (PDF)
+        type: object
+        fields:
+          - { name: programma_pdf, label: Programma, type: file, options: { media: downloads } }
+          - { name: posteroverzicht_pdf, label: Posteroverzicht, type: file, options: { media: downloads } }
+          - { name: voorwaarden_registratie_pdf, label: Algemene voorwaarden registratie, type: file, options: { media: downloads } }
+          - { name: voorwaarden_abstracts_pdf, label: Voorwaarden abstracts, type: file, options: { media: downloads } }
+      - name: links
+        label: Overige links
+        type: object
+        fields:
+          - { name: hotel_boeken, label: Link hotelkamer boeken (leeg = geen knop), type: string }
+          - { name: linkedin, label: Link LinkedIn-pagina SLAAP2027 (leeg = geen knop), type: string }
+          - { name: algemene_voorwaarden, label: Link algemene voorwaarden (footer), type: string }
+          - { name: privacyverklaring, label: Link privacyverklaring (footer), type: string }
+      - name: contact
+        label: Contact
+        type: object
+        fields:
+          - { name: email, label: E-mailadres congresorganisatie, type: string, required: true }
+          - { name: sponsoring_contactpersoon, label: Contactpersoon sponsoring, type: string }
+          - { name: sponsoring_email, label: E-mailadres sponsoring (leeg = alleen contactformulier), type: string }
+
+  - name: pagina-savethedate-nl
+    label: Home (NL)
+    type: file
+    path: src/content/pages/nl/savethedate.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: kicker
+        label: Regel boven de titel
+        type: string
+      - name: label
+        label: Label in het datumblok
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: knop_symposia
+        label: Knop Call for Symposia
+        type: string
+      - name: knop_locatie
+        label: Knop locatie
+        type: string
+      - name: link_locatie
+        label: Link naar locatie (datumblok)
+        type: string
+    - name: intro
+      label: Introductie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: organisatie
+        label: Organisatie
+        type: text
+    - name: verwachten
+      label: Wat kun je verwachten?
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: string
+      - name: punten
+        label: Onderdelen (met icoon)
+        type: object
+        list: true
+        fields:
+        - name: icoon
+          label: Icoon (keynote, symposia, presentatie, poster, eerstelijn, markt of avond)
+          type: string
+        - name: titel
+          label: Titel
+          type: string
+        - name: tekst
+          label: Korte omschrijving
+          type: text
+      - name: taal
+        label: Taal van het programma
+        type: text
+    - name: voor_wie
+      label: Voor wie?
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+    - name: programma
+      label: Denk mee over het programma
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+      - name: tekst_open
+        label: Tekst als indienen open is
+        type: text
+      - name: knop_open
+        label: Knop als indienen open is
+        type: string
+    - name: locatie
+      label: Locatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+  - name: pagina-savethedate-en
+    label: Home (EN)
+    type: file
+    path: src/content/pages/en/savethedate.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: kicker
+        label: Regel boven de titel
+        type: string
+      - name: label
+        label: Label in het datumblok
+        type: string
+      - name: lead
+        label: Intro
+        type: string
+      - name: knop_symposia
+        label: Knop Call for Symposia
+        type: string
+      - name: knop_symposia_open
+        label: Knop Call for Symposia (als indienen open is)
+        type: string
+      - name: knop_locatie
+        label: Knop locatie
+        type: string
+      - name: link_locatie
+        label: Link naar locatie (datumblok)
+        type: string
+    - name: intro
+      label: Introductie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: organisatie
+        label: Organisatie
+        type: text
+    - name: verwachten
+      label: Wat kun je verwachten?
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: string
+      - name: punten
+        label: Onderdelen (met icoon)
+        type: object
+        list: true
+        fields:
+        - name: icoon
+          label: Icoon (keynote, symposia, presentatie, poster, eerstelijn, markt of avond)
+          type: string
+        - name: titel
+          label: Titel
+          type: string
+        - name: tekst
+          label: Korte omschrijving
+          type: text
+      - name: taal
+        label: Taal van het programma
+        type: text
+    - name: voor_wie
+      label: Voor wie?
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+    - name: programma
+      label: Denk mee over het programma
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+      - name: tekst_open
+        label: Tekst als indienen open is
+        type: text
+      - name: knop_open
+        label: Knop als indienen open is
+        type: string
+    - name: locatie
+      label: Locatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+  - name: pagina-locatie-nl
+    label: Locatie (NL)
+    type: file
+    path: src/content/pages/nl/locatie.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+    - name: adres
+      label: Adres
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: website
+        label: Link naar hotelwebsite (bij adres)
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: kaart_titel
+        label: Titel van de kaart (voor schermlezers)
+        type: string
+    - name: bereikbaarheid
+      label: Bereikbaarheid
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: items
+        label: Onderdelen
+        type: object
+        list: true
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: tekst
+          label: Tekst
+          type: text
+      - name: toegankelijk
+        label: Toegankelijkheid
+        type: text
+    - name: overnachten
+      label: Overnachten
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: volgt
+        label: Tekst zolang er geen boekingslink is (leeg = niets tonen)
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+  - name: pagina-locatie-en
+    label: Locatie (EN)
+    type: file
+    path: src/content/pages/en/locatie.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+    - name: adres
+      label: Adres
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: website
+        label: Link naar hotelwebsite (bij adres)
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: kaart_titel
+        label: Titel van de kaart (voor schermlezers)
+        type: string
+    - name: bereikbaarheid
+      label: Bereikbaarheid
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: items
+        label: Onderdelen
+        type: object
+        list: true
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: tekst
+          label: Tekst
+          type: text
+      - name: toegankelijk
+        label: Toegankelijkheid
+        type: text
+    - name: overnachten
+      label: Overnachten
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: volgt
+        label: Tekst zolang er geen boekingslink is (leeg = niets tonen)
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+  - name: pagina-symposium-nl
+    label: Symposium indienen (NL)
+    type: file
+    path: src/content/pages/nl/symposium.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: oproep
+        label: Oproep
+        type: string
+    - name: knop
+      label: Knop
+      type: string
+    - name: knop_binnenkort
+      label: Tekst als indienen nog niet open is
+      type: string
+    - name: knop_gesloten
+      label: Tekst als indienen gesloten is
+      type: string
+    - name: data
+      label: Belangrijke data
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: kop_activiteit
+        label: Kop kolom activiteit
+        type: string
+      - name: kop_datum
+        label: Kop kolom datum
+        type: string
+      - name: rijen
+        label: Rijen
+        type: object
+        list: true
+        fields:
+        - name: activiteit
+          label: Activiteit
+          type: string
+        - name: datum
+          label: Datum
+          type: string
+    - name: richtlijnen
+      label: Richtlijnen (accordeons)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: blokken
+        label: Blokken
+        type: object
+        list: true
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: punten
+          label: Punten
+          type: text
+          list: true
+        - name: intro
+          label: Introductie
+          type: text
+        - name: slot
+          label: Slotzin
+          type: text
+        - name: tekst
+          label: Tekst
+          type: text
+          list: true
+    - name: formulier
+      label: Formulier
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: punten
+        label: Wat we vragen (lijst)
+        type: text
+        list: true
+      - name: slot
+        label: Tekst onder de lijst
+        type: text
+      - name: deadline
+        label: Deadline
+        type: string
+    - name: vragen
+      label: Vragen
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+  - name: pagina-symposium-en
+    label: Symposium indienen (EN)
+    type: file
+    path: src/content/pages/en/symposium.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: oproep
+        label: Oproep
+        type: string
+    - name: knop
+      label: Knop
+      type: string
+    - name: knop_binnenkort
+      label: Tekst als indienen nog niet open is
+      type: string
+    - name: knop_gesloten
+      label: Tekst als indienen gesloten is
+      type: string
+    - name: data
+      label: Belangrijke data
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: kop_activiteit
+        label: Kop kolom activiteit
+        type: string
+      - name: kop_datum
+        label: Kop kolom datum
+        type: string
+      - name: rijen
+        label: Rijen
+        type: object
+        list: true
+        fields:
+        - name: activiteit
+          label: Activiteit
+          type: string
+        - name: datum
+          label: Datum
+          type: string
+    - name: richtlijnen
+      label: Richtlijnen (accordeons)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: blokken
+        label: Blokken
+        type: object
+        list: true
+        fields:
+        - name: titel
+          label: Titel
+          type: string
+        - name: punten
+          label: Punten
+          type: text
+          list: true
+        - name: intro
+          label: Introductie
+          type: string
+        - name: slot
+          label: Slotzin
+          type: text
+        - name: tekst
+          label: Tekst
+          type: text
+          list: true
+    - name: formulier
+      label: Formulier
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: punten
+        label: Wat we vragen (lijst)
+        type: text
+        list: true
+      - name: slot
+        label: Tekst onder de lijst
+        type: text
+      - name: deadline
+        label: Deadline
+        type: string
+    - name: vragen
+      label: Vragen
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+  - name: pagina-contact-nl
+    label: Contact (NL)
+    type: file
+    path: src/content/pages/nl/contact.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: email_label
+        label: Tekst voor het e-mailadres
+        type: string
+    - name: formulier
+      label: Formulier
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: intro
+        label: Introductie
+        type: string
+      - name: verplicht
+        label: Uitleg verplichte velden
+        type: string
+      - name: voornaam
+        label: Veld voornaam
+        type: string
+      - name: achternaam
+        label: Veld achternaam
+        type: string
+      - name: email
+        label: Veld e-mailadres
+        type: string
+      - name: organisatie
+        label: Organisatie
+        type: string
+      - name: bericht
+        label: Veld bericht
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: bezig
+        label: Tekst tijdens versturen
+        type: string
+      - name: bedankt
+        label: Bedankt-tekst
+        type: string
+      - name: bevestiging
+        label: Bevestiging na versturen
+        type: string
+      - name: opnieuw
+        label: Knop nog een bericht
+        type: string
+      - name: fout_ontbreekt
+        label: 'Foutmelding: veld ontbreekt'
+        type: string
+      - name: fout_email
+        label: 'Foutmelding: e-mailadres'
+        type: string
+      - name: fout_verzenden
+        label: 'Foutmelding: versturen mislukt'
+        type: string
+      - name: fout_spam
+        label: 'Foutmelding: robotcheck'
+        type: string
+      - name: privacy
+        label: Tekst onder de verzendknop (privacy)
+        type: text
+    - name: zijbalk
+      label: Zijbalk
+      type: object
+      fields:
+      - name: organisatie_titel
+        label: Titel organisatie
+        type: string
+      - name: snel_titel
+        label: Titel snel geregeld
+        type: string
+      - name: snel
+        label: Snel geregeld
+        type: string
+        list: true
+    - name: sponsoring
+      label: Sponsoring en exposeren
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: oproep
+        label: Oproep
+        type: text
+      - name: oproep_na
+        label: Tekst na het e-mailadres
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: onderwerp
+        label: Onderwerp van de mail
+        type: string
+    - name: organisatie
+      label: Organisatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: leden
+        label: Leden
+        type: string
+        list: true
+      - name: slot
+        label: Slotzin
+        type: text
+    - name: op_de_hoogte
+      label: Blijf op de hoogte
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+  - name: pagina-contact-en
+    label: Contact (EN)
+    type: file
+    path: src/content/pages/en/contact.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Bovenste blok
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: lead
+        label: Intro
+        type: text
+      - name: email_label
+        label: Tekst voor het e-mailadres
+        type: string
+    - name: formulier
+      label: Formulier
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: intro
+        label: Introductie
+        type: string
+      - name: verplicht
+        label: Uitleg verplichte velden
+        type: string
+      - name: voornaam
+        label: Veld voornaam
+        type: string
+      - name: achternaam
+        label: Veld achternaam
+        type: string
+      - name: email
+        label: Veld e-mailadres
+        type: string
+      - name: organisatie
+        label: Organisatie
+        type: string
+      - name: bericht
+        label: Veld bericht
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: bezig
+        label: Tekst tijdens versturen
+        type: string
+      - name: bedankt
+        label: Bedankt-tekst
+        type: string
+      - name: bevestiging
+        label: Bevestiging na versturen
+        type: string
+      - name: opnieuw
+        label: Knop nog een bericht
+        type: string
+      - name: fout_ontbreekt
+        label: 'Foutmelding: veld ontbreekt'
+        type: string
+      - name: fout_email
+        label: 'Foutmelding: e-mailadres'
+        type: string
+      - name: fout_verzenden
+        label: 'Foutmelding: versturen mislukt'
+        type: string
+      - name: fout_spam
+        label: 'Foutmelding: robotcheck'
+        type: string
+      - name: privacy
+        label: Tekst onder de verzendknop (privacy)
+        type: text
+    - name: zijbalk
+      label: Zijbalk
+      type: object
+      fields:
+      - name: organisatie_titel
+        label: Titel organisatie
+        type: string
+      - name: snel_titel
+        label: Titel snel geregeld
+        type: string
+      - name: snel
+        label: Snel geregeld
+        type: string
+        list: true
+    - name: sponsoring
+      label: Sponsoring en exposeren
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: oproep
+        label: Oproep
+        type: text
+      - name: oproep_na
+        label: Tekst na het e-mailadres
+        type: string
+      - name: knop
+        label: Knop
+        type: string
+      - name: onderwerp
+        label: Onderwerp van de mail
+        type: string
+    - name: organisatie
+      label: Organisatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: leden
+        label: Leden
+        type: string
+        list: true
+      - name: slot
+        label: Slotzin
+        type: text
+    - name: op_de_hoogte
+      label: Blijf op de hoogte
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+
+  - name: pagina-privacy-nl
+    label: Privacyverklaring (NL)
+    type: file
+    path: src/content/pages/nl/privacy.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: titel
+      label: Titel
+      type: string
+    - name: blokken
+      label: Onderdelen
+      type: object
+      list: true
+      fields:
+      - name: titel
+        label: Kop
+        type: string
+      - name: intro
+        label: Zin boven de lijst
+        type: text
+      - name: punten
+        label: Lijst
+        type: text
+        list: true
+      - name: tekst
+        label: Alinea's
+        type: text
+        list: true
+    - name: bijgewerkt
+      label: Laatst bijgewerkt
+      type: string
+  - name: pagina-privacy-en
+    label: Privacy statement (EN)
+    type: file
+    path: src/content/pages/en/privacy.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: titel
+      label: Titel
+      type: string
+    - name: blokken
+      label: Onderdelen
+      type: object
+      list: true
+      fields:
+      - name: titel
+        label: Kop
+        type: string
+      - name: intro
+        label: Zin boven de lijst
+        type: text
+      - name: punten
+        label: Lijst
+        type: text
+        list: true
+      - name: tekst
+        label: Alinea's
+        type: text
+        list: true
+    - name: bijgewerkt
+      label: Laatst bijgewerkt
+      type: string

@@ -1,0 +1,52 @@
+seo:
+  titel: Contact
+  omschrijving: Vragen over SLAAP2027? Neem contact op met het congressecretariaat via info@slaapcongres.nl of het contactformulier.
+hero:
+  titel: Vragen over SLAAP2027?
+  lead: Heb je een vraag over het congresprogramma, het indienen van een symposium of abstract, de registratie of de mogelijkheden voor sponsoring? Het congressecretariaat helpt je graag verder.
+  email_label: "E-mail:"
+formulier:
+  titel: Stuur ons een bericht
+  intro: Je kunt ook gebruikmaken van het onderstaande contactformulier.
+  verplicht: Velden met * zijn verplicht.
+  voornaam: Voornaam
+  achternaam: Achternaam
+  email: E-mailadres
+  organisatie: Organisatie
+  bericht: Bericht
+  knop: Verstuur bericht
+  bezig: Bezig met versturen…
+  bedankt: Bedankt,
+  bevestiging: Je bericht is verstuurd. We reageren zo snel mogelijk.
+  opnieuw: Nog een bericht sturen
+  fout_ontbreekt: "Vul nog in:"
+  fout_email: Controleer je e-mailadres, bijvoorbeeld naam@ziekenhuis.nl.
+  fout_verzenden: Het versturen is niet gelukt. Probeer het later opnieuw of mail ons direct.
+  fout_spam: Bevestig eerst dat je geen robot bent.
+  privacy: Lees in onze [privacyverklaring](/privacyverklaring/) hoe we met je gegevens omgaan.
+zijbalk:
+  organisatie_titel: Congresorganisatie
+  snel_titel: Snel geregeld
+  snel:
+    - Vragen over registratie en tarieven
+    - Abstracts en posters
+    - Sponsoring en stands
+    - Route en hotel
+sponsoring:
+  titel: Word partner van SLAAP2027
+  tekst: SLAAP2027 biedt bedrijven en organisaties de gelegenheid om in contact te komen met onderzoekers, clinici en andere professionals uit het Nederlandse slaapveld. Wil je jouw organisatie, producten of innovaties onder de aandacht brengen en nieuwe contacten leggen?
+  oproep: De sponsor- en exposantenpakketten voor 2027 zijn binnenkort beschikbaar. Neem gerust contact met ons op via
+  oproep_na: " om de mogelijkheden te bespreken."
+  knop: Informeer naar de sponsormogelijkheden
+  onderwerp: Sponsormogelijkheden SLAAP2027
+organisatie:
+  titel: Organisatie
+  tekst: "SLAAP2027 wordt georganiseerd door Stichting Slaap Congres Nederland (SSCN), een samenwerking van:"
+  leden:
+    - Nederlandse Vereniging voor Slaap- en Waakonderzoek ([NSWO](https://www.nswo.nl/))
+    - Slaapgeneeskunde Vereniging Nederland ([SVNL](https://www.slaapgeneeskundevereniging.nl/))
+  slot: Het bestuur van SSCN vormt tevens de programmacommissie. De praktische congresorganisatie is in handen van JCC Congress Consultancy & Events ([www.jcc-congress.com](https://www.jcc-congress.com)).
+op_de_hoogte:
+  titel: Blijf op de hoogte
+  tekst: Mis niets van SLAAP2027! Volg ons op LinkedIn voor nieuws over het programma, de sprekers, belangrijke deadlines en de opening van de registratie.
+  knop: Volg SLAAP2027 op LinkedIn

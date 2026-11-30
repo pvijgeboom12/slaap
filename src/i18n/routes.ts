@@ -9,6 +9,9 @@ export const routes = {
   praktisch: { nl: '/praktisch/', en: '/en/practical-information/' },
   sponsors: { nl: '/sponsors/', en: '/en/sponsors/' },
   contact: { nl: '/contact/', en: '/en/contact/' },
+  locatie: { nl: '/locatie/', en: '/en/venue/' },
+  symposium: { nl: '/symposium-indienen/', en: '/en/submit-a-symposium/' },
+  privacy: { nl: '/privacyverklaring/', en: '/en/privacy-statement/' },
 } as const;
 
 export type RouteKey = keyof typeof routes;
@@ -22,6 +25,18 @@ export const nav: { key: RouteKey; nl: string; en: string }[] = [
   { key: 'sponsors', nl: 'Sponsors', en: 'Sponsors' },
   { key: 'contact', nl: 'Contact', en: 'Contact' },
 ];
+
+/** Hoofdmenu in fase 1 (save the date). Zie site.fase. */
+export const navFase1: { key: RouteKey; hash?: string; nl: string; en: string }[] = [
+  { key: 'home', nl: 'Home', en: 'Home' },
+  { key: 'locatie', nl: 'Locatie', en: 'Venue' },
+  { key: 'contact', nl: 'Contact', en: 'Contact' },
+];
+
+/** Link voor de knoppen Call for Symposia: de pagina Symposium indienen, of het blok op de homepage zolang die pagina niet live is. */
+export function cfsPath(lang: Lang, pagina: boolean) {
+  return pagina ? path(lang, 'symposium') : path(lang, 'home', 'call-for-symposia');
+}
 
 /** Pad naar een pagina, eventueel met anker: path('nl', 'praktisch', 'hotel'). */
 export function path(lang: Lang, key: RouteKey, hash?: string) {

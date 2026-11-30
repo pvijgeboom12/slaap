@@ -1,0 +1,69 @@
+# Homepage in fase 1. Teksten van Annick (Websiteteksten SLAAP2027, 23 november 2026; wijzigingen 27 november 2026).
+# Codes tussen accolades worden ingevuld vanuit Instellingen congres: {congresdatum}, {locatie}, {opening_abstracts}, {deadline_symposia}
+seo:
+  titel: Slaapcongres Nederland
+  omschrijving: SLAAP2027, het tweejaarlijkse congres voor iedereen die werkt in de slaapwetenschap en slaapgeneeskunde. 11 en 12 november 2027 in NH Conference Centre Koningshof, Veldhoven.
+hero:
+  kicker: Slaapcongres Nederland
+  label: Save the Date
+  lead: Hét congres in Nederland waar slaapwetenschap en slaapgeneeskunde samenkomen.
+  knop_symposia: Call for Symposia
+  knop_locatie: Locatie
+  link_locatie: Bekijk de locatie
+intro:
+  titel: Waar slaaponderzoek en slaapzorg samenkomen
+  lead: Op 11 en 12 november 2027 komt het Nederlandse slaapveld opnieuw samen tijdens SLAAP2027. Twee dagen waarin de nieuwste wetenschappelijke inzichten en klinische ontwikkelingen centraal staan, van fundamenteel slaaponderzoek tot diagnostiek en behandeling.
+  tekst: SLAAP2027 biedt onderzoekers, artsen, psychologen, verpleegkundigen, technici en andere professionals op het gebied van slaap en waak een podium om kennis te delen, elkaar te inspireren en nieuwe verbindingen te leggen.
+  organisatie: Het congres wordt georganiseerd door Stichting Slaap Congres Nederland (SSCN), een samenwerking van de [NSWO](https://www.nswo.nl/) en de [SVNL](https://www.slaapgeneeskundevereniging.nl/).
+verwachten:
+  titel: Wat kun je verwachten?
+  lead: Een veelzijdig programma waarin wetenschap en praktijk elkaar versterken.
+  # icoon: keynote, symposia, presentatie, poster, eerstelijn, markt, avond
+  punten:
+    - icoon: keynote
+      titel: Keynotes
+      tekst: Inspirerende keynotes van vooraanstaande nationale en internationale sprekers.
+    - icoon: symposia
+      titel: Symposia
+      tekst: Symposia in drie parallelle tracks, met onderwerpen aangedragen door het slaapveld zelf.
+    - icoon: presentatie
+      titel: Mondelinge presentaties
+      tekst: Twee sessies met mondelinge presentaties, waarin onder meer jonge onderzoekers en PhD-studenten hun onderzoek presenteren.
+    - icoon: poster
+      titel: Posterblitssessies
+      tekst: Twee posterblitssessies, waarin onderzoekers hun werk kort en krachtig onder de aandacht brengen.
+    - icoon: eerstelijn
+      titel: Slaap in de eerste lijn
+      tekst: Aandacht voor de eerste lijn, met onderwerpen die aansluiten op de dagelijkse huisartsenpraktijk.
+    - icoon: markt
+      titel: Sponsor- en exposantenmarkt
+      tekst: Een sponsormarkt, met ontwikkelingen op het gebied van slaapdiagnostiek, technologie en behandeling.
+    - icoon: avond
+      titel: Congresavond
+      tekst: Een feestelijke congresavond, met diner, live muziek en gelegenheid om collega's te ontmoeten.
+  taal: Het programma bestaat uit Nederlandstalige en Engelstalige sessies. In ieder tijdslot is minimaal één Engelstalig symposium beschikbaar.
+voor_wie:
+  titel: Voor wie?
+  tekst: SLAAP2027 is er voor iedereen die zich professioneel bezighoudt met slaap en waak. Van jonge onderzoekers tot ervaren specialisten, van de eerste lijn tot gespecialiseerde slaapcentra. Ook professionals uit andere disciplines die in hun dagelijkse praktijk met slaapvraagstukken te maken hebben, zijn van harte welkom.
+programma:
+  titel: Geef samen vorm aan SLAAP2027
+  # tekst_open en knop_open verschijnen vanzelf zodra abstracts.status in Instellingen congres op "open" staat.
+  tekst: |-
+    Welke onderwerpen verdienen een plek op het programma van SLAAP2027? We nodigen het slaapveld uit om symposiumvoorstellen in te dienen en zo bij te dragen aan een inhoudelijk sterk en veelzijdig congres.
+
+    De Call for Symposia opent binnenkort. Je kunt je voorstel indienen tot en met 1 februari 2027. Wil je bericht ontvangen zodra je kunt indienen? Mail dan naar info@slaapcongres.nl.
+  knop: Bekijk de Call for Symposia
+  # knop_mail: zolang de pagina Symposium indienen niet live is (site.symposiumPagina = false).
+  knop_mail: Mail info@slaapcongres.nl
+  tekst_open: |-
+    Welke onderwerpen verdienen een plek op het programma van SLAAP2027? We nodigen het slaapveld uit om symposiumvoorstellen in te dienen en zo bij te dragen aan een inhoudelijk sterk en veelzijdig congres.
+
+    De Call for Symposia is geopend! Dien je voorstel uiterlijk 1 februari 2027 in.
+  knop_open: Dien een symposium in
+locatie:
+  titel: Twee dagen kennis delen én elkaar ontmoeten
+  tekst: |-
+    Een congres is meer dan een inhoudelijk programma. Het is ook dé gelegenheid om collega's te ontmoeten, ervaringen uit te wisselen en nieuwe samenwerkingen te laten ontstaan.
+
+    Met het congres, de sponsormarkt, het congresdiner en het hotel op één locatie biedt NH Conference Centre Koningshof alle ruimte voor ontmoeting, ook buiten de congreszaal.
+  knop: Bekijk de locatie
