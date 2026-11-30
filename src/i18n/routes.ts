@@ -33,11 +33,6 @@ export const navFase1: { key: RouteKey; hash?: string; nl: string; en: string }[
   { key: 'contact', nl: 'Contact', en: 'Contact' },
 ];
 
-/** Link voor de knoppen Call for Symposia: de pagina Symposium indienen, of het blok op de homepage zolang die pagina niet live is. */
-export function cfsPath(lang: Lang, pagina: boolean) {
-  return pagina ? path(lang, 'symposium') : path(lang, 'home', 'call-for-symposia');
-}
-
 /** Pad naar een pagina, eventueel met anker: path('nl', 'praktisch', 'hotel'). */
 export function path(lang: Lang, key: RouteKey, hash?: string) {
   return routes[key][lang] + (hash ? `#${hash}` : '');

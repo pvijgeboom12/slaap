@@ -55,10 +55,8 @@ programma:
   tekst: |-
     Which topics deserve a place in the SLAAP2027 programme? We invite the sleep community to submit symposium proposals and contribute to a scientifically strong and diverse congress programme.
 
-    The Call for Symposia opens soon. The submission deadline is 1 February 2027. Would you like to be notified when submissions open? Email info@slaapcongres.nl.
+    The Call for Symposia will open soon. The submission deadline is 1 February 2027.
   knop: View the Call for Symposia
-  # knop_mail: shown while the Submit a symposium page is not live (site.symposiumPagina = false).
-  knop_mail: Email info@slaapcongres.nl
   tekst_open: |-
     Which topics deserve a place in the SLAAP2027 programme? We invite the sleep community to submit symposium proposals and contribute to a scientifically strong and diverse congress programme.
 

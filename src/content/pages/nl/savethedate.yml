@@ -51,10 +51,8 @@ programma:
   tekst: |-
     Welke onderwerpen verdienen een plek op het programma van SLAAP2027? We nodigen het slaapveld uit om symposiumvoorstellen in te dienen en zo bij te dragen aan een inhoudelijk sterk en veelzijdig congres.
 
-    De Call for Symposia opent binnenkort. Je kunt je voorstel indienen tot en met 1 februari 2027. Wil je bericht ontvangen zodra je kunt indienen? Mail dan naar info@slaapcongres.nl.
+    De Call for Symposia opent binnenkort. Je kunt je voorstel indienen tot en met 1 februari 2027.
   knop: Bekijk de Call for Symposia
-  # knop_mail: zolang de pagina Symposium indienen niet live is (site.symposiumPagina = false).
-  knop_mail: Mail info@slaapcongres.nl
   tekst_open: |-
     Welke onderwerpen verdienen een plek op het programma van SLAAP2027? We nodigen het slaapveld uit om symposiumvoorstellen in te dienen en zo bij te dragen aan een inhoudelijk sterk en veelzijdig congres.
 
