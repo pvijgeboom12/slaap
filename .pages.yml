@@ -95,6 +95,7 @@ content:
           - { name: posteroverzicht_pdf, label: Posteroverzicht, type: file, options: { media: downloads } }
           - { name: voorwaarden_registratie_pdf, label: Algemene voorwaarden registratie, type: file, options: { media: downloads } }
           - { name: voorwaarden_abstracts_pdf, label: Voorwaarden abstracts, type: file, options: { media: downloads } }
+          - { name: symposium_uitleg_pdf, label: Stap-voor-stap uitleg indieningsformulier symposia, type: file, options: { media: downloads } }
       - name: links
         label: Overige links
         type: object
@@ -604,6 +605,9 @@ content:
         - name: titel
           label: Titel
           type: string
+        - name: anker
+          label: Anker in de URL (bijv. sprekersvoorwaarden, leeg = geen)
+          type: string
         - name: punten
           label: Punten
           type: text
@@ -637,6 +641,9 @@ content:
         type: text
       - name: deadline
         label: Deadline
+        type: string
+      - name: uitleg_pdf
+        label: Linktekst stap-voor-stap uitleg (pdf onder Instellingen congres, Downloads)
         type: string
     - name: vragen
       label: Vragen
@@ -728,6 +735,9 @@ content:
         - name: titel
           label: Titel
           type: string
+        - name: anker
+          label: Anker in de URL (bijv. sprekersvoorwaarden, leeg = geen)
+          type: string
         - name: punten
           label: Punten
           type: text
@@ -761,6 +771,9 @@ content:
         type: text
       - name: deadline
         label: Deadline
+        type: string
+      - name: uitleg_pdf
+        label: Linktekst stap-voor-stap uitleg (pdf onder Instellingen congres, Downloads)
         type: string
     - name: vragen
       label: Vragen

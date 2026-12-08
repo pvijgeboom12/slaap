@@ -45,7 +45,7 @@ const t = {
 }[lang];
 const s = settings();
 const fase1 = site.fase === 1;
-const plaats = [s.congres?.locatie_kort || s.congres?.locatie, s.congres?.plaats].filter(Boolean).join(', ');
+const plaats = [s.congres?.locatie || s.congres?.locatie_kort, s.congres?.plaats].filter(Boolean).join(', ');
 const quick = fase1
   ? [
       { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },

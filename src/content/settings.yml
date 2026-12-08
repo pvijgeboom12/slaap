@@ -36,13 +36,13 @@ abstracts:
   status: binnenkort
   opent_op: 2026-12-01
   deadline_abstracts:
-  deadline_symposia: 2027-02-01
+  deadline_symposia: 2027-02-15
   bericht_acceptatie:
   link_abstract:
   link_symposium:
   melding_binnenkort:
-    nl: Indienen kan vanaf {opening_abstracts}.
-    en: Submission opens on {opening_abstracts}.
+    nl: Indienen opent binnenkort.
+    en: Submission will open soon.
   melding_gesloten:
     nl: Het indienen van abstracts en symposiumvoorstellen is gesloten.
     en: Abstract and symposium submission is closed.
@@ -52,6 +52,8 @@ downloads:
   posteroverzicht_pdf:
   voorwaarden_registratie_pdf:
   voorwaarden_abstracts_pdf:
+  # Stap-voor-stap uitleg bij het Eventira-indieningsformulier (pagina Symposium indienen). Pdf volgt van Annick.
+  symposium_uitleg_pdf:
 
 links:
   hotel_boeken:
