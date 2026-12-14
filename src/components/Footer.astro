@@ -12,6 +12,8 @@ const t = {
     home: 'SLAAP2027, naar de homepage',
     about: ['Slaapcongres Nederland'],
     orgBy: 'Georganiseerd door',
+    sscn: 'Stichting Slaap Congres Nederland (SSCN)',
+    sponsoring: 'Sponsoring',
     nswo: 'Nederlandse Vereniging voor Slaap- en Waakonderzoek (NSWO)',
     svnl: 'Slaapgeneeskunde Vereniging Nederland (SVNL)',
     under: 'verenigd in Stichting Slaap Congres Nederland (SSCN)',
@@ -27,8 +29,10 @@ const t = {
   },
   en: {
     home: 'SLAAP2027, to the homepage',
-    about: ['Slaapcongres Nederland'],
+    about: ['Dutch Sleep Congress'],
     orgBy: 'Organised by',
+    sscn: 'the Dutch Sleep Congress Foundation (SSCN)',
+    sponsoring: 'Sponsorship',
     nswo: 'Dutch Society for Sleep-Wake Research (NSWO)',
     svnl: 'Dutch Society for Sleep Medicine (SVNL)',
     under: 'A joint initiative of NSWO and SVNL, organised by Stichting Slaap Congres Nederland (SSCN).',
@@ -50,6 +54,7 @@ const quick = fase1
   ? [
       { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },
       { href: path(lang, 'locatie'), label: lang === 'nl' ? 'Locatie' : 'Venue' },
+      { href: path(lang, 'contact', 'partner'), label: t.sponsoring },
       { href: path(lang, 'contact'), label: lang === 'nl' ? 'Contact' : 'Contact' },
     ]
   : [
@@ -77,9 +82,7 @@ const col = 'display:flex;flex-direction:column;gap:10px';
       </div>
       <div style={col}>
         <h2 style={h2}>{t.orgBy}</h2>
-        <a class="foot-link" href="https://www.nswo.nl/">{t.nswo}</a>
-        <a class="foot-link" href="https://www.slaapgeneeskundevereniging.nl/">{t.svnl}</a>
-        <p class="soft" style="font-size:16px">{t.under}</p>
+        <p class="soft" style="font-size:16px">{t.sscn}</p>
       </div>
       <div style={col}>
         <h2 style={h2}>{t.pco}</h2>

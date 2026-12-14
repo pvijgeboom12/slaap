@@ -95,7 +95,8 @@ content:
           - { name: posteroverzicht_pdf, label: Posteroverzicht, type: file, options: { media: downloads } }
           - { name: voorwaarden_registratie_pdf, label: Algemene voorwaarden registratie, type: file, options: { media: downloads } }
           - { name: voorwaarden_abstracts_pdf, label: Voorwaarden abstracts, type: file, options: { media: downloads } }
-          - { name: symposium_uitleg_pdf, label: Stap-voor-stap uitleg indieningsformulier symposia, type: file, options: { media: downloads } }
+          - { name: symposium_uitleg_pdf, label: Stap-voor-stap uitleg indieningsformulier symposia (NL), type: file, options: { media: downloads } }
+          - { name: symposium_uitleg_pdf_en, label: Stap-voor-stap uitleg indieningsformulier symposia (EN), type: file, options: { media: downloads } }
       - name: links
         label: Overige links
         type: object
@@ -190,6 +191,15 @@ content:
         - name: tekst
           label: Korte omschrijving
           type: text
+        - name: link_tekst
+          label: Link onder de tekst (optioneel)
+          type: string
+        - name: link_pagina
+          label: Pagina van de link (bv. contact)
+          type: string
+        - name: link_anker
+          label: Anker op die pagina (bv. partner)
+          type: string
       - name: taal
         label: Taal van het programma
         type: text
@@ -223,7 +233,7 @@ content:
         label: Knop als indienen open is
         type: string
     - name: locatie
-      label: Locatie
+      label: Kennis delen en netwerken
       type: object
       fields:
       - name: titel
@@ -232,6 +242,9 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: foto_alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
       - name: knop
         label: Knop
         type: string
@@ -316,6 +329,15 @@ content:
         - name: tekst
           label: Korte omschrijving
           type: text
+        - name: link_tekst
+          label: Link onder de tekst (optioneel)
+          type: string
+        - name: link_pagina
+          label: Pagina van de link (bv. contact)
+          type: string
+        - name: link_anker
+          label: Anker op die pagina (bv. partner)
+          type: string
       - name: taal
         label: Taal van het programma
         type: text
@@ -349,7 +371,7 @@ content:
         label: Knop als indienen open is
         type: string
     - name: locatie
-      label: Locatie
+      label: Kennis delen en netwerken
       type: object
       fields:
       - name: titel
@@ -358,6 +380,9 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: foto_alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
       - name: knop
         label: Knop
         type: string
@@ -390,6 +415,17 @@ content:
       - name: tekst
         label: Tekst
         type: text
+    - name: fotos
+      label: Foto's van de locatie
+      type: object
+      list: true
+      fields:
+      - name: naam
+        label: Bestandsnaam (in src/assets/foto)
+        type: string
+      - name: alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
     - name: adres
       label: Adres
       type: object
@@ -472,6 +508,17 @@ content:
       - name: tekst
         label: Tekst
         type: text
+    - name: fotos
+      label: Foto's van de locatie
+      type: object
+      list: true
+      fields:
+      - name: naam
+        label: Bestandsnaam (in src/assets/foto)
+        type: string
+      - name: alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
     - name: adres
       label: Adres
       type: object
@@ -908,22 +955,29 @@ content:
       - name: onderwerp
         label: Onderwerp van de mail
         type: string
-    - name: organisatie
-      label: Organisatie
+    - name: over_organisatie
+      label: Over de organisatie
       type: object
       fields:
       - name: titel
         label: Titel
         type: string
+      - name: subtitel
+        label: Subtitel
+        type: string
       - name: tekst
-        label: Tekst
+        label: Alinea's
         type: text
-      - name: leden
-        label: Leden
+        list: true
+      - name: bestuur_titel
+        label: Titel bestuur
+        type: string
+      - name: bestuur
+        label: Bestuursleden
         type: string
         list: true
       - name: slot
-        label: Slotzin
+        label: Slotalinea
         type: text
     - name: op_de_hoogte
       label: Blijf op de hoogte
@@ -1061,22 +1115,29 @@ content:
       - name: onderwerp
         label: Onderwerp van de mail
         type: string
-    - name: organisatie
-      label: Organisatie
+    - name: over_organisatie
+      label: Over de organisatie
       type: object
       fields:
       - name: titel
         label: Titel
         type: string
+      - name: subtitel
+        label: Subtitel
+        type: string
       - name: tekst
-        label: Tekst
+        label: Alinea's
         type: text
-      - name: leden
-        label: Leden
+        list: true
+      - name: bestuur_titel
+        label: Titel bestuur
+        type: string
+      - name: bestuur
+        label: Bestuursleden
         type: string
         list: true
       - name: slot
-        label: Slotzin
+        label: Slotalinea
         type: text
     - name: op_de_hoogte
       label: Blijf op de hoogte

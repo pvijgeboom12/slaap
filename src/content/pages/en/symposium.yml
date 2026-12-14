@@ -9,7 +9,7 @@ hero:
   tekst: We are looking for strong, innovative and clinically relevant symposia that contribute to knowledge exchange and collaboration in sleep science and sleep medicine. Special attention goes to the link between scientific research and daily clinical practice. Proposals from all disciplines and fields within sleep are welcome.
   oproep: Do you have a topic that deserves a stage? Submit your proposal!
 knop: Submit symposium proposal
-knop_binnenkort: Submissions will open soon.
+knop_binnenkort: ""
 knop_gesloten: Symposium submissions are closed.
 data:
   titel: Key dates
@@ -19,7 +19,7 @@ data:
     - activiteit: Submission deadline
       datum: Monday 15 February 2027, 23:59 CET
     - activiteit: Selection announced
-      datum: End of March 2027
+      datum: Beginning of April 2027
 richtlijnen:
   titel: Guidelines for symposium proposals
   blokken:
@@ -39,7 +39,7 @@ richtlijnen:
         - The programme committee determines the day and time slot of each symposium. We therefore ask all speakers to be available on both congress days. If a speaker is unavailable on either day, please indicate this in the submission form.
         - Symposia must be scientifically independent and free from commercial or promotional content. Wherever possible, generic names should be used rather than brand or product names. Sponsored sessions are scheduled separately within the programme.
         - In consultation with the main submitter, the programme committee reserves the right to modify a proposal, combine it with another proposal or adjust its duration.
-    - titel: Speaker benefits and conditions
+    - titel: Information for speakers
       anker: speaker-conditions
       intro: "Speakers in selected symposia will receive:"
       punten:
@@ -76,7 +76,7 @@ formulier:
     - an overall description of the symposium (max. 300 words);
     - an explanation of how the presentations form a coherent symposium;
     - the scientific and/or clinical relevance;
-    - the target audience, level and 1 to 3 learning objectives;
+    - learning objectives;
     - "per presentation: a short description (50–100 words, not a full abstract);"
     - "per speaker and chair: a conflict of interest declaration. A short biography is optional at submission; after acceptance we will ask for it for the programme and accreditation."
   slot: This information will also be used for congress accreditation purposes. You can save your proposal as a draft and make changes until the submission deadline. No further changes can be made after the deadline.

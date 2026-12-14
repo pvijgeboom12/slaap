@@ -5,7 +5,12 @@ seo:
 hero:
   titel: Alles onder één dak
   lead: SLAAP2027 vindt op 11 en 12 november 2027 plaats in NH Conference Centre Koningshof in Veldhoven, vlak bij Eindhoven. Dit voormalige klooster, omgeven door groen, biedt alle ruimte voor twee dagen vol wetenschap, ontmoeting en inspiratie.
-  tekst: "Van de plenaire sessies en symposia tot de sponsormarkt, het congresdiner en de feestavond: alles vindt plaats onder één dak. Ook overnachten kan op de congreslocatie."
+  tekst: "Van de plenaire sessies en symposia tot de sponsormarkt en het congresdiner en feest: alles vindt plaats onder één dak. Ook overnachten kan op de congreslocatie."
+fotos:
+  - naam: nh-koningshof.jpg
+    alt: NH Conference Centre Koningshof in Veldhoven
+  - naam: nh-koningshof-entree.jpg
+    alt: Entree van NH Conference Centre Koningshof
 adres:
   titel: Adres
   website: "[NH Koningshof op nh-hotels.com](https://www.nh-hotels.com/nl/hotel/nh-eindhoven-conference-centre-koningshof)"
@@ -25,6 +30,6 @@ bereikbaarheid:
 # Overnachten: zodra de congresprijzen bekend zijn bij "volgt": "Binnenkort vind je hier meer informatie over het reserveren van een hotelkamer tegen het speciale congrestarief."
 overnachten:
   titel: Overnachten
-  tekst: Wil je na een congresdag, het diner en de feestavond niet meer naar huis reizen? NH Koningshof beschikt over ruim 500 hotelkamers op de congreslocatie.
-  volgt: ""
+  tekst: Wil je na een congresdag of het congresdiner en feest niet meer naar huis reizen? NH Koningshof beschikt over ruim 500 hotelkamers op de congreslocatie.
+  volgt: Binnenkort volgt hier een link om een hotelkamer op de congreslocatie te boeken.
   knop: Hotel boeken

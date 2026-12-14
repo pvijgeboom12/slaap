@@ -1,22 +1,22 @@
 # Homepage in phase 1. English texts from Annick (Website texts SLAAP2027 – English, 24 November 2026; changes 27 November 2026).
 # Codes in curly brackets are filled in from the congress settings: {congresdatum}, {locatie}, {opening_abstracts}, {deadline_symposia}
 seo:
-  titel: Slaapcongres Nederland
+  titel: Dutch Sleep Congress
   omschrijving: SLAAP2027, the biennial congress for professionals in sleep science and sleep medicine. 11 and 12 November 2027 at NH Conference Centre Koningshof, Veldhoven, the Netherlands.
 hero:
-  kicker: Slaapcongres Nederland
+  kicker: Dutch Sleep Congress
   label: Save the Date
-  lead: The leading congress in the Netherlands bringing together sleep science and sleep medicine.
+  lead: The leading congress in the Netherlands for sleep science and sleep medicine
   # knop_symposia_open appears automatically once abstracts.status is "open".
   knop_symposia: View the Call for Symposia
   knop_symposia_open: Submit symposium proposal
   knop_locatie: Explore the venue
   link_locatie: Explore the venue
 intro:
-  titel: Where sleep science and clinical practice meet
+  titel: About SLAAP2027
   lead: On 11 and 12 November 2027, the Dutch sleep community will come together once again for SLAAP2027. Two days dedicated to the latest scientific insights and clinical developments, from fundamental sleep research to diagnosis and treatment.
   tekst: SLAAP2027 provides a platform for researchers, physicians, psychologists, nurses, technicians and other professionals working in the field of sleep and wakefulness to share knowledge, inspire one another and build new connections.
-  organisatie: The congress is organised by the Dutch Sleep Congress Foundation (Stichting Slaap Congres Nederland, SSCN), a collaboration between the Dutch Society for Sleep-Wake Research ([NSWO](https://www.nswo.nl/)) and the Dutch Society for Sleep Medicine ([SVNL](https://www.slaapgeneeskundevereniging.nl/)).
+  organisatie: Organised by the Dutch Sleep Congress Foundation (SSCN)
 verwachten:
   titel: What to expect
   lead: A diverse programme that brings science and clinical practice together.
@@ -39,9 +39,12 @@ verwachten:
     - icoon: markt
       titel: Industry exhibition
       tekst: An industry exhibition, showcasing developments in sleep diagnostics, technology and treatment.
+      link_tekst: Become a partner of SLAAP2027 →
+      link_pagina: contact
+      link_anker: partner
     - icoon: avond
-      titel: Congress evening
-      tekst: A congress evening with dinner, live music and opportunities to connect with colleagues.
+      titel: Congress dinner and party
+      tekst: A festive congress dinner and party, with live music and opportunities to connect with colleagues.
   taal: The programme features sessions in both Dutch and English. At least one English-language session will be available in each time slot.
 voor_wie:
   titel: Who should attend?
@@ -55,17 +58,18 @@ programma:
   tekst: |-
     Which topics deserve a place in the SLAAP2027 programme? We invite the sleep community to submit symposium proposals and contribute to a scientifically strong and diverse congress programme.
 
-    The Call for Symposia will open soon. The submission deadline is 15 February 2027.
+    The submission deadline is 15 February 2027.
   knop: View the Call for Symposia
   tekst_open: |-
     Which topics deserve a place in the SLAAP2027 programme? We invite the sleep community to submit symposium proposals and contribute to a scientifically strong and diverse congress programme.
 
-    The Call for Symposia is now open! Submit your proposal by 15 February 2027.
+    The submission deadline is 15 February 2027.
   knop_open: Submit symposium proposal
 locatie:
-  titel: Two days to learn, share and connect
+  titel: Sharing knowledge and networking
   tekst: |-
-    A congress is about more than its scientific programme. It is also an opportunity to meet colleagues, exchange experiences and establish new collaborations.
+    SLAAP2027 brings together professionals from across the sleep field. Alongside the scientific programme, there is plenty of opportunity to catch up with colleagues, exchange experiences and explore new collaborations.
 
-    With the congress, industry exhibition, congress dinner and accommodation all under one roof, NH Conference Centre Koningshof offers plenty of opportunities to connect beyond the scientific sessions.
+    With the congress rooms, industry exhibition, congress dinner and hotel all in one venue, NH Conference Centre Koningshof offers ample space to do so.
+  foto_alt: Audience applauding during a session at SLAAP2025
   knop: Explore the venue

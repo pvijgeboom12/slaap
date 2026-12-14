@@ -39,13 +39,21 @@ sponsoring:
   oproep_na: " om de mogelijkheden te bespreken."
   knop: Informeer naar de sponsormogelijkheden
   onderwerp: Sponsormogelijkheden SLAAP2027
-organisatie:
-  titel: Organisatie
-  tekst: "SLAAP2027 wordt georganiseerd door Stichting Slaap Congres Nederland (SSCN), een samenwerking van:"
-  leden:
-    - Nederlandse Vereniging voor Slaap- en Waakonderzoek ([NSWO](https://www.nswo.nl/))
-    - Slaapgeneeskunde Vereniging Nederland ([SVNL](https://www.slaapgeneeskundevereniging.nl/))
-  slot: Het bestuur van SSCN vormt tevens de programmacommissie. De praktische congresorganisatie is in handen van JCC Congress Consultancy & Events ([www.jcc-congress.com](https://www.jcc-congress.com)).
+over_organisatie:
+  titel: Over de organisatie
+  subtitel: Stichting Slaap Congres Nederland (SSCN)
+  tekst:
+    - Het Slaapcongres wordt georganiseerd door de Stichting Slaap Congres Nederland (SSCN). Deze onafhankelijke stichting werd in 2016 opgericht op initiatief van Monique Vlak, Hans Hamburger en Karel Schreuder, destijds bestuursleden van de NSWO.
+    - Het bestuur bestaat uit leden van de NSWO en de SVNL en wisselt per congres van samenstelling. Om de continuïteit te waarborgen, blijft de aftredende voorzitter nog één congres als bestuurslid betrokken.
+  bestuur_titel: Bestuur SLAAP2027
+  bestuur:
+    - Raymond Noordam – voorzitter
+    - Karin van Rijn – penningmeester
+    - Merel van Gilst
+    - Mink Schinkelshoek
+    - Pauline van Hirtum
+    - Jos Straetmans
+  slot: Het bestuur is nauw betrokken bij de inhoudelijke invulling en de organisatie van het congres. De praktische organisatie en uitvoering zijn in handen van JCC Congress Consultancy & Events.
 op_de_hoogte:
   titel: Blijf op de hoogte
   tekst: Mis niets van SLAAP2027! Volg ons op LinkedIn voor nieuws over het programma, de sprekers, belangrijke deadlines en de opening van de registratie.

@@ -10,7 +10,7 @@ hero:
   tekst: We zoeken inhoudelijk sterke, vernieuwende en klinisch relevante symposia die bijdragen aan kennisuitwisseling en samenwerking binnen de slaapwetenschap en slaapgeneeskunde. Bijzondere aandacht gaat uit naar de verbinding tussen wetenschappelijk onderzoek en de dagelijkse klinische praktijk. Voorstellen uit alle disciplines en aandachtsgebieden binnen het slaapveld zijn welkom.
   oproep: Heb jij een onderwerp dat een podium verdient? Dien je voorstel in!
 knop: Dien je symposium in
-knop_binnenkort: Het indienen opent binnenkort.
+knop_binnenkort: ""
 knop_gesloten: Het indienen van symposiumvoorstellen is gesloten.
 data:
   titel: Belangrijke data
@@ -20,7 +20,7 @@ data:
     - activiteit: Deadline indienen
       datum: maandag 15 februari 2027, 23.59 uur
     - activiteit: Bekendmaking selectie
-      datum: Eind maart 2027
+      datum: Begin april 2027
 richtlijnen:
   titel: Richtlijnen voor symposiumvoorstellen
   blokken:
@@ -40,7 +40,7 @@ richtlijnen:
         - De programmacommissie bepaalt op welke dag en in welk tijdslot een symposium wordt geprogrammeerd. We vragen alle sprekers daarom op beide congresdagen beschikbaar te zijn. Kan een spreker op een van de dagen niet, geef dit dan aan in het indieningsformulier.
         - Symposia zijn inhoudelijk onafhankelijk en bevatten geen commerciële of productgerichte inhoud. Gebruik in presentaties bij voorkeur generieke namen in plaats van merk- of productnamen.
         - De programmacommissie kan een voorstel in overleg met de hoofdindiener aanpassen, samenvoegen met een ander voorstel of een andere duur toekennen.
-    - titel: Voorwaarden voor sprekers
+    - titel: Informatie voor sprekers
       anker: sprekersvoorwaarden
       intro: "Sprekers van geselecteerde symposia ontvangen:"
       punten:
@@ -77,7 +77,7 @@ formulier:
     - een algemene beschrijving van het symposium (max. 300 woorden);
     - een toelichting op hoe de presentaties samen één samenhangend symposium vormen;
     - de wetenschappelijke en/of klinische relevantie;
-    - de doelgroep, het niveau en 1 tot 3 leerdoelen;
+    - leerdoelen;
     - "per presentatie: een korte beschrijving (50–100 woorden, geen volledig abstract);"
     - "per spreker en voorzitter: een verklaring over belangenverstrengeling. Een korte biografie is bij het indienen optioneel; na acceptatie vragen we die op voor het programma en de accreditatie."
   slot: Deze gegevens gebruiken we ook voor de accreditatie van het congres. Je kunt tussentijds opslaan en je voorstel aanpassen tot de deadline. Na de deadline kunnen voorstellen niet meer worden gewijzigd.
