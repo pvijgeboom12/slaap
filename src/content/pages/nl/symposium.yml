@@ -71,18 +71,17 @@ richtlijnen:
         - Ook wanneer een symposiumvoorstel niet wordt geselecteerd, kan een afzonderlijke bijdrage interessant zijn voor het congresprogramma. In het formulier geeft elke spreker daarom aan of de programmacommissie zijn of haar bijdrage in dat geval los mag beoordelen. De commissie kan deze sprekers vervolgens uitnodigen een individueel abstract in te dienen voor een mondelinge presentatie of poster.
         - Een dergelijke uitnodiging betekent niet dat de bijdrage automatisch wordt geaccepteerd. Het abstract moet vóór de deadline van de Call for Abstracts worden ingediend en doorloopt de gebruikelijke beoordelingsprocedure. De data van de Call for Abstracts worden later bekendgemaakt. De sprekersvergoedingen voor geselecteerde symposia gelden niet voor individuele abstractpresentaties.
 formulier:
-  titel: Indienen via het online formulier
-  tekst: "Je dient je voorstel in via het online formulier. Daarin vragen we:"
+  titel: Zo dien je in
+  tekst: "Je dient je symposiumvoorstel in via het online formulier. Ter voorbereiding raden we je aan de volgende informatie te verzamelen:"
   punten:
-    - een algemene beschrijving van het symposium (max. 300 woorden);
-    - een toelichting op hoe de presentaties samen één samenhangend symposium vormen;
-    - de wetenschappelijke en/of klinische relevantie;
-    - leerdoelen;
-    - "per presentatie: een korte beschrijving (50–100 woorden, geen volledig abstract);"
-    - "per spreker en voorzitter: een verklaring over belangenverstrengeling. Een korte biografie is bij het indienen optioneel; na acceptatie vragen we die op voor het programma en de accreditatie."
-  slot: Deze gegevens gebruiken we ook voor de accreditatie van het congres. Je kunt tussentijds opslaan en je voorstel aanpassen tot de deadline. Na de deadline kunnen voorstellen niet meer worden gewijzigd.
-  deadline: "**Deadline:** maandag 15 februari 2027 om 23.59 uur."
-  uitleg_pdf: Stap-voor-stap uitleg voor het indieningsformulier (pdf)
+    - Titel en beschrijving – een titel (max. 15 woorden) en een beschrijving van het symposium (max. 300 woorden), waarin je de wetenschappelijke en/of klinische relevantie en de onderlinge samenhang van de presentaties toelicht.
+    - Leerdoelen – één tot drie concrete leerdoelen.
+    - Opzet en planning – de gewenste duur (75 of 90 minuten), beschikbaarheid, voorkeurstaal en een voorstel voor de tijdsindeling.
+    - Voorzitters – de gegevens van één of twee voorzitters.
+    - Presentaties – per presentatie de gegevens van de spreker, de titel en een korte inhoudelijke beschrijving (50–100 woorden). Een volledig abstract is niet vereist.
+    - Belangenverstrengeling – voor iedere voorzitter en spreker een verklaring over eventuele belangenverstrengeling.
+  slot: Je antwoorden worden automatisch opgeslagen en je kunt je voorstel aanpassen tot de deadline.
+  uitleg_pdf: Stap-voor-stap uitleg (pdf)
 vragen:
   titel: Vragen over je voorstel?
   tekst: Heb je vragen over de indieningsprocedure, de voorwaarden of het formulier? Neem gerust contact op met het congressecretariaat via

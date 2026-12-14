@@ -1,7 +1,6 @@
 ---
 import { nav, navFase1, path, routes, type Lang, type RouteKey } from '../i18n/routes';
 import { site } from '../lib/site';
-import { settings } from '../lib/content';
 
 interface Props {
   lang: Lang;
@@ -14,11 +13,9 @@ const t = {
 }[lang];
 const fase1 = site.fase === 1;
 const items: { key: RouteKey; hash?: string; nl: string; en: string }[] = fase1 ? navFase1 : nav;
-// Zodra de Call for Symposia open is (abstracts.status open + link_symposium), gaat de knop rechtstreeks naar het Eventira-formulier.
-const ab = settings().abstracts ?? {};
-const cfsLink: string = ab.status === 'open' ? ab.link_symposium || '' : '';
+// De knop gaat naar de callpagina, zodat bezoekers eerst de richtlijnen lezen (Annick, 14 dec). Alleen de knoppen op de callpagina zelf gaan naar Eventira.
 const cta = fase1
-  ? { href: cfsLink || path(lang, 'symposium'), label: lang === 'nl' ? 'Dien een symposium in' : 'Submit symposium proposal' }
+  ? { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit a symposium' }
   : { href: path(lang, 'registratie'), label: t.cta };
 const langStyle = 'display:inline-flex;align-items:center;justify-content:center;text-decoration:none';
 ---

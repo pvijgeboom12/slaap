@@ -8,7 +8,7 @@ hero:
   lead: The SLAAP2027 programme committee invites researchers, clinicians and other professionals to submit a symposium proposal for the congress on 11 and 12 November 2027.
   tekst: We are looking for strong, innovative and clinically relevant symposia that contribute to knowledge exchange and collaboration in sleep science and sleep medicine. Special attention goes to the link between scientific research and daily clinical practice. Proposals from all disciplines and fields within sleep are welcome.
   oproep: Do you have a topic that deserves a stage? Submit your proposal!
-knop: Submit symposium proposal
+knop: Submit your symposium
 knop_binnenkort: ""
 knop_gesloten: Symposium submissions are closed.
 data:
@@ -70,18 +70,17 @@ richtlijnen:
         - Even if a symposium proposal is not selected, individual contributions may still be of interest to the scientific programme. In the submission form, each speaker is asked whether their contribution may be considered individually in the event that the symposium is not selected. The programme committee may subsequently invite these speakers to submit an individual abstract for an oral or poster presentation.
         - Such an invitation does not guarantee acceptance. Abstracts must be submitted before the Call for Abstracts deadline and will undergo the standard review process. The dates of the Call for Abstracts will be announced at a later stage. The speaker benefits offered to selected symposium speakers do not apply to individual abstract presentations.
 formulier:
-  titel: Submit your proposal
-  tekst: "Symposium proposals must be submitted via the online submission form. You will be asked to provide:"
+  titel: How to submit
+  tekst: "Please submit your symposium proposal using the online submission form. We recommend preparing the following information in advance:"
   punten:
-    - an overall description of the symposium (max. 300 words);
-    - an explanation of how the presentations form a coherent symposium;
-    - the scientific and/or clinical relevance;
-    - learning objectives;
-    - "per presentation: a short description (50–100 words, not a full abstract);"
-    - "per speaker and chair: a conflict of interest declaration. A short biography is optional at submission; after acceptance we will ask for it for the programme and accreditation."
-  slot: This information will also be used for congress accreditation purposes. You can save your proposal as a draft and make changes until the submission deadline. No further changes can be made after the deadline.
-  deadline: "**Deadline:** Monday 15 February 2027, 23:59 CET."
-  uitleg_pdf: Step-by-step guide to the submission form (PDF)
+    - Title and description – a symposium title (max. 15 words) and a description (max. 300 words) outlining the scientific and/or clinical relevance of the symposium and how the individual presentations complement one another.
+    - Learning objectives – one to three clearly defined learning objectives.
+    - Format and scheduling – preferred duration (75 or 90 minutes), availability, preferred language and a proposed programme with timings.
+    - Chairs – details of one or two symposium chairs.
+    - Presentations – speaker details, a title and a brief summary (50–100 words) for each presentation. A full abstract is not required.
+    - Conflicts of interest – a declaration of any potential conflicts of interest for each chair and speaker.
+  slot: Your answers are saved automatically and you can edit your proposal until the deadline.
+  uitleg_pdf: Step-by-step guide (PDF)
 vragen:
   titel: Questions about your proposal?
   tekst: Do you have questions about the submission procedure, the conditions or the form? Please contact the congress secretariat at

@@ -54,7 +54,7 @@ const quick = fase1
   ? [
       { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },
       { href: path(lang, 'locatie'), label: lang === 'nl' ? 'Locatie' : 'Venue' },
-      { href: path(lang, 'contact', 'partner'), label: t.sponsoring },
+      { href: path(lang, 'sponsoring'), label: t.sponsoring },
       { href: path(lang, 'contact'), label: lang === 'nl' ? 'Contact' : 'Contact' },
     ]
   : [
@@ -86,7 +86,7 @@ const col = 'display:flex;flex-direction:column;gap:10px';
       </div>
       <div style={col}>
         <h2 style={h2}>{t.pco}</h2>
-        <p class="soft" style="font-size:16px">JCC Congress Consultancy &amp; Events</p>
+        <a class="foot-link" href="https://www.jcc-congress.com" rel="noopener">JCC Congress Consultancy &amp; Events</a>
         <a class="foot-link" href={`mailto:${email}`}>{email}</a>
         <a class="foot-link" href={path(lang, 'contact')}>{t.form}</a>
       </div>
