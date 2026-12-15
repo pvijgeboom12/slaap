@@ -19,6 +19,8 @@ formulier:
   bedankt: Bedankt,
   bevestiging: Je bericht is verstuurd. We reageren zo snel mogelijk.
   opnieuw: Nog een bericht sturen
+  # Voorinvulling bericht via /contact/?onderwerp=sponsoring
+  voorinvul_sponsoring: "Ik heb een vraag over de sponsormogelijkheden van SLAAP2027."
   fout_ontbreekt: "Vul nog in:"
   fout_email: Controleer je e-mailadres, bijvoorbeeld naam@ziekenhuis.nl.
   fout_verzenden: Het versturen is niet gelukt. Probeer het later opnieuw of mail ons direct.

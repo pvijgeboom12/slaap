@@ -20,6 +20,7 @@ formulier:
   bedankt: Thank you,
   bevestiging: Your message has been sent. We will reply as soon as possible.
   opnieuw: Send another message
+  voorinvul_sponsoring: "I have a question about sponsorship opportunities at SLAAP2027."
   fout_ontbreekt: "Please fill in:"
   fout_email: Please check your email address, for example name@hospital.org.
   fout_verzenden: Sending failed. Please try again later or email us directly.

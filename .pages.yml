@@ -1135,17 +1135,34 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: mogelijkheden_titel
+        label: Kop sponsormogelijkheden
+        type: string
+      - name: mogelijkheden
+        label: Sponsormogelijkheden
+        type: object
+        list: true
+        fields:
+        - name: naam
+          label: Naam
+          type: string
+        - name: tekst
+          label: Tekst
+          type: text
       - name: oproep
         label: Oproep
         type: text
-      - name: oproep_na
-        label: Tekst na het e-mailadres
-        type: string
       - name: knop
-        label: Knop
+        label: Knop (mail)
         type: string
       - name: onderwerp
         label: Onderwerp van de mail
+        type: string
+      - name: formulier_voor
+        label: Tekst voor de formulierlink
+        type: string
+      - name: formulier_link
+        label: Tekst formulierlink
         type: string
   - name: pagina-over-en
     label: Over SLAAP2027 (EN)
@@ -1220,17 +1237,34 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: mogelijkheden_titel
+        label: Kop sponsormogelijkheden
+        type: string
+      - name: mogelijkheden
+        label: Sponsormogelijkheden
+        type: object
+        list: true
+        fields:
+        - name: naam
+          label: Naam
+          type: string
+        - name: tekst
+          label: Tekst
+          type: text
       - name: oproep
         label: Oproep
         type: text
-      - name: oproep_na
-        label: Tekst na het e-mailadres
-        type: string
       - name: knop
-        label: Knop
+        label: Knop (mail)
         type: string
       - name: onderwerp
         label: Onderwerp van de mail
+        type: string
+      - name: formulier_voor
+        label: Tekst voor de formulierlink
+        type: string
+      - name: formulier_link
+        label: Tekst formulierlink
         type: string
   - name: pagina-privacy-nl
     label: Privacyverklaring (NL)

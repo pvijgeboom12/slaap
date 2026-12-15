@@ -12,6 +12,9 @@ hero:
   knop_symposia_open: Submit symposium proposal
   knop_locatie: Explore the venue
   link_locatie: Explore the venue
+  knop_hero: Submit a symposium
+  deadline_hero: Submissions until 15 February 2027
+  agenda: Add to calendar
 intro:
   titel: About SLAAP2027
   lead: On 11 and 12 November 2027, the Dutch sleep community will come together once again for SLAAP2027. Two days dedicated to the latest scientific insights and clinical developments, from fundamental sleep research to diagnosis and treatment.

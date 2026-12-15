@@ -10,6 +10,8 @@ hero:
   tekst: We zoeken inhoudelijk sterke, vernieuwende en klinisch relevante symposia die bijdragen aan kennisuitwisseling en samenwerking binnen de slaapwetenschap en slaapgeneeskunde. Bijzondere aandacht gaat uit naar de verbinding tussen wetenschappelijk onderzoek en de dagelijkse klinische praktijk. Voorstellen uit alle disciplines en aandachtsgebieden binnen het slaapveld zijn welkom.
   oproep: Heb jij een onderwerp dat een podium verdient? Dien je voorstel in!
 knop: Dien je symposium in
+# Korte uitleg bij de knoppen naar Eventira
+eventira_uitleg: Je gaat verder op de site van Eventira. Daar vul je je e-mailadres in en ontvang je een persoonlijke link naar het indieningsformulier. Een account is niet nodig.
 knop_binnenkort: ""
 knop_gesloten: Het indienen van symposiumvoorstellen is gesloten.
 data:
