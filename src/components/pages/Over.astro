@@ -12,8 +12,8 @@ const c = page(lang, 'over');
 const o = c.over_organisatie;
 ---
 
-<BaseLayout lang={lang} page="over" title={c.seo.titel} description={c.seo.omschrijving} ogImage="slaap-sprekers_foto73.jpg">
-<section class="night" style="position:relative;padding-top:clamp(80px,10vw,144px);overflow:hidden"><Photo class="hero-media" name="slaap-sprekers_foto73.jpg" alt="" priority /><div class="shade-side" aria-hidden="true"></div><div class="wrap" style="position:relative;display:flex;flex-direction:column;gap:20px;padding-bottom:clamp(64px,8vw,104px)"><h1 class="h1" style="color:#FFFFFF;max-width:920px">{c.hero.titel}</h1></div></section>
+<BaseLayout lang={lang} page="over" title={c.seo.titel} description={c.seo.omschrijving} ogImage="slaap-sfeer-checkin.jpg">
+<section class="night" style="position:relative;padding-top:clamp(80px,10vw,144px);overflow:hidden"><Photo class="hero-media" name="slaap-sfeer-checkin.jpg" alt="" priority style="object-position:65% 55%" /><div class="shade-side" aria-hidden="true"></div><div class="wrap" style="position:relative;display:flex;flex-direction:column;gap:20px;padding-bottom:clamp(64px,8vw,104px)"><h1 class="h1" style="color:#FFFFFF;max-width:920px">{c.hero.titel}</h1></div></section>
 
 <section class="sec"><div class="wrap"><div style="display:flex;flex-direction:column;gap:20px;max-width:820px"><h2 class="h2">{o.titel}</h2><h3 class="h3">{o.subtitel}</h3>{o.tekst.map((p: string) => <p class="muted"><R t={p} lang={lang} /></p>)}<div class="panel" style="display:flex;flex-direction:column;gap:12px"><h3 class="h3">{o.bestuur_titel}</h3><ul style="display:flex;flex-direction:column;gap:6px;padding-left:20px">{o.bestuur.map((b: string) => <li>{b}</li>)}</ul></div><p class="muted"><R t={o.slot} lang={lang} /></p></div></div></section>
 </BaseLayout>
