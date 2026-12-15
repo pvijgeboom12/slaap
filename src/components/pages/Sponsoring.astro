@@ -1,0 +1,21 @@
+---
+// Pagina Sponsoring (Annick, 14 dec 2026). Teksten: src/content/pages/{nl,en}/sponsoring.yml. Mailadres: settings.yml (contact.sponsoring_email).
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import R from '../R.astro';
+import Photo from '../Photo.astro';
+import { type Lang } from '../../i18n/routes';
+import { page, settings } from '../../lib/content';
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const c = page(lang, 'sponsoring');
+const sp = c.sponsoring;
+const st = settings();
+const sponsorMail: string = st.contact?.sponsoring_email || st.contact?.email || 'info@slaapcongres.nl';
+---
+
+<BaseLayout lang={lang} page="sponsoring" title={c.seo.titel} description={c.seo.omschrijving} ogImage="slaap-expo_foto268.jpg">
+<section class="night" style="position:relative;padding-top:clamp(80px,10vw,144px);overflow:hidden"><Photo class="hero-media" name="slaap-expo_foto268.jpg" alt="" priority /><div class="shade-side" aria-hidden="true"></div><div class="wrap" style="position:relative;display:flex;flex-direction:column;gap:20px;padding-bottom:clamp(64px,8vw,104px)"><h1 class="h1" style="color:#FFFFFF;max-width:920px">{sp.titel}</h1></div></section>
+
+<section class="sec"><div class="wrap"><div style="display:flex;flex-direction:column;gap:16px;max-width:820px"><p class="lead"><R t={sp.tekst} lang={lang} /></p><p class="muted"><R t={sp.oproep} lang={lang} /> <a href={`mailto:${sponsorMail}`} style="color:#155A8A;font-weight:700">{sponsorMail}</a>{sp.oproep_na ?? '.'}</p><div><a class="btn btn-primary" href={`mailto:${sponsorMail}?subject=${encodeURIComponent(sp.onderwerp)}`}>{sp.knop}</a></div></div></div></section>
+</BaseLayout>

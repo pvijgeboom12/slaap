@@ -1,34 +1,33 @@
-# Pagina Symposium indienen (Call for Symposia). Teksten van Annick (23 november 2026; wijzigingen 27 november 2026).
-# Op 1 december: abstracts.status op "open" en link_symposium invullen, dan verschijnt overal de knop naar het formulier.
+# Pagina Symposium indienen (Call for Symposia). Teksten van Annick (23 november 2026; wijzigingen 27 november en 8 december 2026).
+# Bij de lancering: abstracts.status op "open" en link_symposium invullen, dan verschijnt overal de knop naar het formulier.
 # De knoppen linken naar abstracts.link_symposium in Instellingen congres (Eventira-formulier, link volgt van Annick).
 seo:
   titel: Symposium indienen
-  omschrijving: Call for Symposia SLAAP2027. Dien vóór 1 februari 2027 een symposiumvoorstel in voor het congres op 11 en 12 november 2027.
+  omschrijving: Call for Symposia SLAAP2027. Dien vóór 15 februari 2027 een symposiumvoorstel in voor het congres op 11 en 12 november 2027.
 hero:
   titel: Call for Symposia SLAAP2027
   lead: De programmacommissie van SLAAP2027 nodigt onderzoekers, clinici en andere professionals uit om een symposiumvoorstel in te dienen voor het congres op 11 en 12 november 2027.
   tekst: We zoeken inhoudelijk sterke, vernieuwende en klinisch relevante symposia die bijdragen aan kennisuitwisseling en samenwerking binnen de slaapwetenschap en slaapgeneeskunde. Bijzondere aandacht gaat uit naar de verbinding tussen wetenschappelijk onderzoek en de dagelijkse klinische praktijk. Voorstellen uit alle disciplines en aandachtsgebieden binnen het slaapveld zijn welkom.
   oproep: Heb jij een onderwerp dat een podium verdient? Dien je voorstel in!
 knop: Dien je symposium in
-knop_binnenkort: Indienen kan vanaf {opening_abstracts}.
+knop_binnenkort: ""
 knop_gesloten: Het indienen van symposiumvoorstellen is gesloten.
 data:
   titel: Belangrijke data
   kop_activiteit: Activiteit
   kop_datum: Datum
   rijen:
-    - activiteit: Opening Call for Symposia
-      datum: 1 december 2026
     - activiteit: Deadline indienen
-      datum: 1 februari 2027, 23.59 uur
+      datum: maandag 15 februari 2027, 23.59 uur
     - activiteit: Bekendmaking selectie
-      datum: Eind maart 2027
+      datum: Begin april 2027
 richtlijnen:
   titel: Richtlijnen voor symposiumvoorstellen
   blokken:
     - titel: Opzet en programma
       punten:
         - Een symposium duurt 75 of 90 minuten. De programmacommissie bepaalt de definitieve duur en plaatsing in het programma.
+        - De totale sessieduur omvat de introductie, presentaties, vragen en discussie. De voorzitters verdelen de tijd binnen hun symposium.
         - Een symposium van 75 minuten heeft maximaal drie sprekers, bij 90 minuten zijn maximaal vier sprekers toegestaan. Een voorzitter die zelf geen presentatie verzorgt, telt hierbij niet mee.
         - Per symposium zijn maximaal twee voorzitters toegestaan.
         - De hoofdindiener is het aanspreekpunt voor de programmacommissie en geeft berichten en besluiten door aan alle betrokkenen. De hoofdindiener kan voorzitter en/of spreker zijn, maar dit is niet verplicht.
@@ -41,7 +40,8 @@ richtlijnen:
         - De programmacommissie bepaalt op welke dag en in welk tijdslot een symposium wordt geprogrammeerd. We vragen alle sprekers daarom op beide congresdagen beschikbaar te zijn. Kan een spreker op een van de dagen niet, geef dit dan aan in het indieningsformulier.
         - Symposia zijn inhoudelijk onafhankelijk en bevatten geen commerciële of productgerichte inhoud. Gebruik in presentaties bij voorkeur generieke namen in plaats van merk- of productnamen.
         - De programmacommissie kan een voorstel in overleg met de hoofdindiener aanpassen, samenvoegen met een ander voorstel of een andere duur toekennen.
-    - titel: Voorwaarden voor sprekers
+    - titel: Informatie voor sprekers
+      anker: sprekersvoorwaarden
       intro: "Sprekers van geselecteerde symposia ontvangen:"
       punten:
         - gratis toegang tot het congres op de dag van hun presentatie;
@@ -51,12 +51,12 @@ richtlijnen:
         - Er wordt geen honorarium verstrekt. Deelname aan het congresdiner is niet inbegrepen. Voorzitters en hoofdindieners die zelf geen presentatie verzorgen, komen niet in aanmerking voor deze vergoedingen. We vragen je als hoofdindiener deze voorwaarden vooraf met alle betrokkenen af te stemmen.
         - Sprekers ontvangen na selectie, in de eerste helft van 2027, een persoonlijke link om zich te registreren. Wil je als spreker ook de andere congresdag bijwonen, dan geldt daarvoor een gereduceerd tarief.
         - Kan een spreker onverhoopt niet aanwezig zijn, meld dit dan zo snel mogelijk schriftelijk via info@slaapcongres.nl. Een vervangende spreker is alleen mogelijk in overleg met de programmacommissie.
-        - Met het indienen van een voorstel geef je toestemming om de titel, de beschrijving en de namen, functies en bio's van de sprekers te publiceren in het congresprogramma, op de website en in de congresapp.
+        - Met het indienen van een voorstel geef je toestemming om de titel, de beschrijving en de namen, functies, organisaties en biografieën van de sprekers te publiceren in het congresprogramma, op de website en in de congresapp.
     - titel: Hoe worden voorstellen beoordeeld?
       intro: "De programmacommissie beoordeelt alle ingediende voorstellen op basis van de volgende criteria:"
       punten:
         - "**Inhoudelijke kwaliteit en diepgang:** een duidelijke inhoudelijke focus, met meer diepgang dan een algemeen overzicht."
-        - "**Klinische relevantie:** de betekenis van het onderwerp voor diagnostiek, behandeling of de dagelijkse praktijk."
+        - "**Wetenschappelijke en/of klinische relevantie:** het belang van het onderwerp voor onderzoek, diagnostiek, behandeling of de dagelijkse praktijk."
         - "**Wetenschappelijke onderbouwing:** de kwaliteit en actualiteit van de gepresenteerde kennis."
         - "**Aansluiting op het congresprogramma:** de bijdrage aan een evenwichtig en veelzijdig programma."
         - "**Vernieuwing:** nieuwe inzichten, ontwikkelingen of invalshoeken, ook ten opzichte van SLAAP2025."
@@ -71,16 +71,17 @@ richtlijnen:
         - Ook wanneer een symposiumvoorstel niet wordt geselecteerd, kan een afzonderlijke bijdrage interessant zijn voor het congresprogramma. In het formulier geeft elke spreker daarom aan of de programmacommissie zijn of haar bijdrage in dat geval los mag beoordelen. De commissie kan deze sprekers vervolgens uitnodigen een individueel abstract in te dienen voor een mondelinge presentatie of poster.
         - Een dergelijke uitnodiging betekent niet dat de bijdrage automatisch wordt geaccepteerd. Het abstract moet vóór de deadline van de Call for Abstracts worden ingediend en doorloopt de gebruikelijke beoordelingsprocedure. De data van de Call for Abstracts worden later bekendgemaakt. De sprekersvergoedingen voor geselecteerde symposia gelden niet voor individuele abstractpresentaties.
 formulier:
-  titel: Indienen via het online formulier
-  tekst: "Je dient je voorstel in via het online formulier. Daarin vragen we:"
+  titel: Zo dien je in
+  tekst: "Je dient je symposiumvoorstel in via het online formulier. Ter voorbereiding raden we je aan de volgende informatie te verzamelen:"
   punten:
-    - een algemene beschrijving van het symposium (ca. 300 woorden);
-    - per spreker een korte beschrijving van de bijdrage (min. 50 en max. 100 woorden, geen volledig abstract);
-    - "een toelichting op de samenhang: hoe de afzonderlijke bijdragen samen één symposium vormen;"
-    - de leerdoelen en de beoogde doelgroep (bijvoorbeeld basis, verdieping of eerste lijn);
-    - per spreker een korte bio en een verklaring over mogelijke belangenverstrengeling.
-  slot: Deze gegevens gebruiken we ook voor de accreditatie van het congres. Je kunt tussentijds opslaan en je voorstel aanpassen tot de deadline. Na de deadline kunnen voorstellen niet meer worden gewijzigd.
-  deadline: "**Deadline:** maandag 1 februari 2027 om 23.59 uur."
+    - Titel en beschrijving – een titel (max. 15 woorden) en een beschrijving van het symposium (max. 300 woorden), waarin je de wetenschappelijke en/of klinische relevantie en de onderlinge samenhang van de presentaties toelicht.
+    - Leerdoelen – één tot drie concrete leerdoelen.
+    - Opzet en planning – de gewenste duur (75 of 90 minuten), beschikbaarheid, voorkeurstaal en een voorstel voor de tijdsindeling.
+    - Voorzitters – de gegevens van één of twee voorzitters.
+    - Presentaties – per presentatie de gegevens van de spreker, de titel en een korte inhoudelijke beschrijving (50–100 woorden). Een volledig abstract is niet vereist.
+    - Belangenverstrengeling – voor iedere voorzitter en spreker een verklaring over eventuele belangenverstrengeling.
+  slot: Je antwoorden worden automatisch opgeslagen en je kunt je voorstel aanpassen tot de deadline.
+  uitleg_pdf: Stap-voor-stap uitleg (pdf)
 vragen:
   titel: Vragen over je voorstel?
   tekst: Heb je vragen over de indieningsprocedure, de voorwaarden of het formulier? Neem gerust contact op met het congressecretariaat via

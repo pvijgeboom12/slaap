@@ -5,7 +5,12 @@ seo:
 hero:
   titel: Your congress venue
   lead: SLAAP2027 takes place on 11 and 12 November 2027 at NH Conference Centre Koningshof in Veldhoven, near Eindhoven. Set in green surroundings, this former monastery provides a welcoming setting for two days of scientific exchange, learning and networking.
-  tekst: From plenary lectures and symposia to the industry exhibition, congress dinner and evening party, everything takes place under one roof. On-site accommodation allows you to make the most of your congress experience.
+  tekst: From plenary lectures and symposia to the industry exhibition and the congress dinner and party, everything takes place under one roof. On-site accommodation allows you to make the most of your congress experience.
+fotos:
+  - naam: nh-koningshof.jpg
+    alt: NH Conference Centre Koningshof in Veldhoven
+  - naam: nh-koningshof-entree.jpg
+    alt: Entrance of NH Conference Centre Koningshof
 adres:
   titel: Address
   website: "[Visit the hotel website](https://www.nh-hotels.com/en/hotel/nh-eindhoven-conference-centre-koningshof)"
@@ -25,6 +30,6 @@ bereikbaarheid:
 # Accommodation: once the congress rates are known, set "volgt" to: "Information on how to book a hotel room at the special congress rate will be available soon."
 overnachten:
   titel: Accommodation
-  tekst: Prefer not to travel home after a congress day, the dinner and the evening party? NH Koningshof has 509 guest rooms on site.
-  volgt: ""
+  tekst: Prefer not to travel home after a congress day or the congress dinner and party? NH Koningshof has 509 guest rooms on site.
+  volgt: A booking link for hotel rooms at the congress venue will be available here soon.
   knop: Book your hotel

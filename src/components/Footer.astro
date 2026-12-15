@@ -12,6 +12,8 @@ const t = {
     home: 'SLAAP2027, naar de homepage',
     about: ['Slaapcongres Nederland'],
     orgBy: 'Georganiseerd door',
+    sscn: 'Stichting Slaap Congres Nederland (SSCN)',
+    sponsoring: 'Sponsoring',
     nswo: 'Nederlandse Vereniging voor Slaap- en Waakonderzoek (NSWO)',
     svnl: 'Slaapgeneeskunde Vereniging Nederland (SVNL)',
     under: 'verenigd in Stichting Slaap Congres Nederland (SSCN)',
@@ -29,6 +31,8 @@ const t = {
     home: 'SLAAP2027, to the homepage',
     about: ['Dutch Sleep Congress'],
     orgBy: 'Organised by',
+    sscn: 'the Dutch Sleep Congress Foundation (SSCN)',
+    sponsoring: 'Sponsorship',
     nswo: 'Dutch Society for Sleep-Wake Research (NSWO)',
     svnl: 'Dutch Society for Sleep Medicine (SVNL)',
     under: 'A joint initiative of NSWO and SVNL, organised by Stichting Slaap Congres Nederland (SSCN).',
@@ -45,11 +49,12 @@ const t = {
 }[lang];
 const s = settings();
 const fase1 = site.fase === 1;
-const plaats = [s.congres?.locatie_kort || s.congres?.locatie, s.congres?.plaats].filter(Boolean).join(', ');
+const plaats = [s.congres?.locatie || s.congres?.locatie_kort, s.congres?.plaats].filter(Boolean).join(', ');
 const quick = fase1
   ? [
       { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },
       { href: path(lang, 'locatie'), label: lang === 'nl' ? 'Locatie' : 'Venue' },
+      { href: path(lang, 'sponsoring'), label: t.sponsoring },
       { href: path(lang, 'contact'), label: lang === 'nl' ? 'Contact' : 'Contact' },
     ]
   : [
@@ -77,13 +82,11 @@ const col = 'display:flex;flex-direction:column;gap:10px';
       </div>
       <div style={col}>
         <h2 style={h2}>{t.orgBy}</h2>
-        <a class="foot-link" href="https://www.nswo.nl/">{t.nswo}</a>
-        <a class="foot-link" href="https://www.slaapgeneeskundevereniging.nl/">{t.svnl}</a>
-        <p class="soft" style="font-size:16px">{t.under}</p>
+        <p class="soft" style="font-size:16px">{t.sscn}</p>
       </div>
       <div style={col}>
         <h2 style={h2}>{t.pco}</h2>
-        <p class="soft" style="font-size:16px">JCC Congress Consultancy &amp; Events</p>
+        <a class="foot-link" href="https://www.jcc-congress.com" rel="noopener">JCC Congress Consultancy &amp; Events</a>
         <a class="foot-link" href={`mailto:${email}`}>{email}</a>
         <a class="foot-link" href={path(lang, 'contact')}>{t.form}</a>
       </div>

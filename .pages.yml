@@ -95,6 +95,8 @@ content:
           - { name: posteroverzicht_pdf, label: Posteroverzicht, type: file, options: { media: downloads } }
           - { name: voorwaarden_registratie_pdf, label: Algemene voorwaarden registratie, type: file, options: { media: downloads } }
           - { name: voorwaarden_abstracts_pdf, label: Voorwaarden abstracts, type: file, options: { media: downloads } }
+          - { name: symposium_uitleg_pdf, label: Stap-voor-stap uitleg indieningsformulier symposia (NL), type: file, options: { media: downloads } }
+          - { name: symposium_uitleg_pdf_en, label: Stap-voor-stap uitleg indieningsformulier symposia (EN), type: file, options: { media: downloads } }
       - name: links
         label: Overige links
         type: object
@@ -189,6 +191,15 @@ content:
         - name: tekst
           label: Korte omschrijving
           type: text
+        - name: link_tekst
+          label: Link onder de tekst (optioneel)
+          type: string
+        - name: link_pagina
+          label: Pagina van de link (bv. contact)
+          type: string
+        - name: link_anker
+          label: Anker op die pagina (bv. partner)
+          type: string
       - name: taal
         label: Taal van het programma
         type: text
@@ -222,7 +233,7 @@ content:
         label: Knop als indienen open is
         type: string
     - name: locatie
-      label: Locatie
+      label: Kennis delen en netwerken
       type: object
       fields:
       - name: titel
@@ -231,6 +242,9 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: foto_alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
       - name: knop
         label: Knop
         type: string
@@ -315,6 +329,15 @@ content:
         - name: tekst
           label: Korte omschrijving
           type: text
+        - name: link_tekst
+          label: Link onder de tekst (optioneel)
+          type: string
+        - name: link_pagina
+          label: Pagina van de link (bv. contact)
+          type: string
+        - name: link_anker
+          label: Anker op die pagina (bv. partner)
+          type: string
       - name: taal
         label: Taal van het programma
         type: text
@@ -348,7 +371,7 @@ content:
         label: Knop als indienen open is
         type: string
     - name: locatie
-      label: Locatie
+      label: Kennis delen en netwerken
       type: object
       fields:
       - name: titel
@@ -357,6 +380,9 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: foto_alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
       - name: knop
         label: Knop
         type: string
@@ -389,6 +415,17 @@ content:
       - name: tekst
         label: Tekst
         type: text
+    - name: fotos
+      label: Foto's van de locatie
+      type: object
+      list: true
+      fields:
+      - name: naam
+        label: Bestandsnaam (in src/assets/foto)
+        type: string
+      - name: alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
     - name: adres
       label: Adres
       type: object
@@ -471,6 +508,17 @@ content:
       - name: tekst
         label: Tekst
         type: text
+    - name: fotos
+      label: Foto's van de locatie
+      type: object
+      list: true
+      fields:
+      - name: naam
+        label: Bestandsnaam (in src/assets/foto)
+        type: string
+      - name: alt
+        label: Beschrijving van de foto (alt-tekst)
+        type: string
     - name: adres
       label: Adres
       type: object
@@ -604,6 +652,9 @@ content:
         - name: titel
           label: Titel
           type: string
+        - name: anker
+          label: Anker in de URL (bijv. sprekersvoorwaarden, leeg = geen)
+          type: string
         - name: punten
           label: Punten
           type: text
@@ -637,6 +688,9 @@ content:
         type: text
       - name: deadline
         label: Deadline
+        type: string
+      - name: uitleg_pdf
+        label: Linktekst stap-voor-stap uitleg (pdf onder Instellingen congres, Downloads)
         type: string
     - name: vragen
       label: Vragen
@@ -728,6 +782,9 @@ content:
         - name: titel
           label: Titel
           type: string
+        - name: anker
+          label: Anker in de URL (bijv. sprekersvoorwaarden, leeg = geen)
+          type: string
         - name: punten
           label: Punten
           type: text
@@ -761,6 +818,9 @@ content:
         type: text
       - name: deadline
         label: Deadline
+        type: string
+      - name: uitleg_pdf
+        label: Linktekst stap-voor-stap uitleg (pdf onder Instellingen congres, Downloads)
         type: string
     - name: vragen
       label: Vragen
@@ -873,45 +933,6 @@ content:
         label: Snel geregeld
         type: string
         list: true
-    - name: sponsoring
-      label: Sponsoring en exposeren
-      type: object
-      fields:
-      - name: titel
-        label: Titel
-        type: string
-      - name: tekst
-        label: Tekst
-        type: text
-      - name: oproep
-        label: Oproep
-        type: text
-      - name: oproep_na
-        label: Tekst na het e-mailadres
-        type: string
-      - name: knop
-        label: Knop
-        type: string
-      - name: onderwerp
-        label: Onderwerp van de mail
-        type: string
-    - name: organisatie
-      label: Organisatie
-      type: object
-      fields:
-      - name: titel
-        label: Titel
-        type: string
-      - name: tekst
-        label: Tekst
-        type: text
-      - name: leden
-        label: Leden
-        type: string
-        list: true
-      - name: slot
-        label: Slotzin
-        type: text
     - name: op_de_hoogte
       label: Blijf op de hoogte
       type: object
@@ -1026,6 +1047,83 @@ content:
         label: Snel geregeld
         type: string
         list: true
+    - name: op_de_hoogte
+      label: Blijf op de hoogte
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: tekst
+        label: Tekst
+        type: text
+      - name: knop
+        label: Knop
+        type: string
+
+  - name: pagina-over-nl
+    label: Over SLAAP2027 (NL)
+    type: file
+    path: src/content/pages/nl/over.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: hero
+      label: Kop
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+    - name: over_organisatie
+      label: Over de organisatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: subtitel
+        label: Subtitel
+        type: string
+      - name: tekst
+        label: Alinea's
+        type: text
+        list: true
+      - name: bestuur_titel
+        label: Titel bestuur
+        type: string
+      - name: bestuur
+        label: Bestuursleden
+        type: string
+        list: true
+      - name: slot
+        label: Slotalinea
+        type: text
+  - name: pagina-sponsoring-nl
+    label: Sponsoring (NL)
+    type: file
+    path: src/content/pages/nl/sponsoring.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
     - name: sponsoring
       label: Sponsoring en exposeren
       type: object
@@ -1048,25 +1146,71 @@ content:
       - name: onderwerp
         label: Onderwerp van de mail
         type: string
-    - name: organisatie
-      label: Organisatie
+  - name: pagina-over-en
+    label: Over SLAAP2027 (EN)
+    type: file
+    path: src/content/pages/en/over.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
       type: object
       fields:
       - name: titel
         label: Titel
         type: string
-      - name: tekst
-        label: Tekst
+      - name: omschrijving
+        label: Omschrijving in Google
         type: text
-      - name: leden
-        label: Leden
+    - name: hero
+      label: Kop
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+    - name: over_organisatie
+      label: Over de organisatie
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: subtitel
+        label: Subtitel
+        type: string
+      - name: tekst
+        label: Alinea's
+        type: text
+        list: true
+      - name: bestuur_titel
+        label: Titel bestuur
+        type: string
+      - name: bestuur
+        label: Bestuursleden
         type: string
         list: true
       - name: slot
-        label: Slotzin
+        label: Slotalinea
         type: text
-    - name: op_de_hoogte
-      label: Blijf op de hoogte
+  - name: pagina-sponsoring-en
+    label: Sponsoring (EN)
+    type: file
+    path: src/content/pages/en/sponsoring.yml
+    format: yaml
+    fields:
+    - name: seo
+      label: Zoekmachines (Google)
+      type: object
+      fields:
+      - name: titel
+        label: Titel
+        type: string
+      - name: omschrijving
+        label: Omschrijving in Google
+        type: text
+    - name: sponsoring
+      label: Sponsoring en exposeren
       type: object
       fields:
       - name: titel
@@ -1075,10 +1219,18 @@ content:
       - name: tekst
         label: Tekst
         type: text
+      - name: oproep
+        label: Oproep
+        type: text
+      - name: oproep_na
+        label: Tekst na het e-mailadres
+        type: string
       - name: knop
         label: Knop
         type: string
-
+      - name: onderwerp
+        label: Onderwerp van de mail
+        type: string
   - name: pagina-privacy-nl
     label: Privacyverklaring (NL)
     type: file

@@ -19,7 +19,7 @@ const data = {
   eventAttendanceMode: 'https://schema.org/OfflineEventAttendanceMode',
   inLanguage: ['nl', 'en'],
   url: new URL(routes.home[lang], site.url).href,
-  image: img ? [new URL(img, site.url).href] : undefined,
+  image: img ? [new URL(img.src, site.url).href] : undefined,
   description: lang === 'nl'
     ? 'Het tweejaarlijkse congres voor iedereen die werkt in de slaapwetenschap en slaapgeneeskunde.'
     : 'The biennial congress for everyone working in sleep science and sleep medicine.',

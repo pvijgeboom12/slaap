@@ -16,7 +16,7 @@ export const site = {
    * Bij livegang op true zetten; verder hoeft er niets te veranderen.
    * Previews op *.workers.dev blijven altijd noindex (zie astro.config.mjs).
    */
-  indexable: false,
+  indexable: true,
   /** Cloudflare Web Analytics-token (cookieloos). Leeg = geen analytics. */
   cfAnalyticsToken: '',
   /**

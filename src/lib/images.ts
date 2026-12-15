@@ -42,5 +42,6 @@ export async function foto(name: string, quality?: number) {
 export async function ogFoto(name: string) {
   const meta = fotos[`/src/assets/foto/${name}`]?.default;
   if (!meta) return undefined;
-  return (await getImage({ src: meta, width: 1200, format: 'jpg' })).src;
+  const img = await getImage({ src: meta, width: 1200, format: 'jpg' });
+  return { src: img.src, width: Number(img.attributes.width), height: Number(img.attributes.height) };
 }

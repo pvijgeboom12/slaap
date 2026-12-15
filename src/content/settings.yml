@@ -33,16 +33,16 @@ registratie:
 
 abstracts:
   # binnenkort | open | gesloten
-  status: binnenkort
+  status: open
   opent_op: 2026-12-01
   deadline_abstracts:
-  deadline_symposia: 2027-02-01
+  deadline_symposia: 2027-02-15
   bericht_acceptatie:
   link_abstract:
-  link_symposium:
+  link_symposium: https://www.eventira.app/events/1dfbe66f-3576-4eeb-b035-d86c38bdc583/abstracts/calls/3a58b328-4f8a-4a6f-967a-c832e0cb7214
   melding_binnenkort:
-    nl: Indienen kan vanaf {opening_abstracts}.
-    en: Submission opens on {opening_abstracts}.
+    nl: Indienen opent binnenkort.
+    en: Submission will open soon.
   melding_gesloten:
     nl: Het indienen van abstracts en symposiumvoorstellen is gesloten.
     en: Abstract and symposium submission is closed.
@@ -52,6 +52,10 @@ downloads:
   posteroverzicht_pdf:
   voorwaarden_registratie_pdf:
   voorwaarden_abstracts_pdf:
+  # Stap-voor-stap uitleg bij het Eventira-indieningsformulier (pagina Symposium indienen). Pdf volgt van Annick.
+  symposium_uitleg_pdf: /downloads/SLAAP2027_Call_for_Symposia_zo_dien_je_in_NL.pdf
+  # Engelse versie (pagina Submit a symposium)
+  symposium_uitleg_pdf_en: /downloads/SLAAP2027_Call_for_Symposia_how_to_submit_EN.pdf
 
 links:
   hotel_boeken:

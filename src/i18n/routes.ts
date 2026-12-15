@@ -12,6 +12,8 @@ export const routes = {
   locatie: { nl: '/locatie/', en: '/en/venue/' },
   symposium: { nl: '/symposium-indienen/', en: '/en/submit-a-symposium/' },
   privacy: { nl: '/privacyverklaring/', en: '/en/privacy-statement/' },
+  over: { nl: '/over-slaap2027/', en: '/en/about-slaap2027/' },
+  sponsoring: { nl: '/sponsoring/', en: '/en/sponsorship/' },
 } as const;
 
 export type RouteKey = keyof typeof routes;
@@ -29,7 +31,10 @@ export const nav: { key: RouteKey; nl: string; en: string }[] = [
 /** Hoofdmenu in fase 1 (save the date). Zie site.fase. */
 export const navFase1: { key: RouteKey; hash?: string; nl: string; en: string }[] = [
   { key: 'home', nl: 'Home', en: 'Home' },
+  { key: 'over', nl: 'Over SLAAP2027', en: 'About SLAAP2027' },
+  { key: 'symposium', nl: 'Call for Symposia', en: 'Call for Symposia' },
   { key: 'locatie', nl: 'Locatie', en: 'Venue' },
+  { key: 'sponsoring', nl: 'Sponsoring', en: 'Sponsorship' },
   { key: 'contact', nl: 'Contact', en: 'Contact' },
 ];
 
