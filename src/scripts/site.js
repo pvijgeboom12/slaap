@@ -11,6 +11,12 @@
       b.setAttribute('aria-label', open ? (en ? 'Close menu' : 'Menu sluiten') : (en ? 'Open menu' : 'Menu openen'));
     });
   }
+  // Verborgen e-mailadressen terugzetten (zie mailObfuscation in astro.config.mjs)
+  [].slice.call(document.querySelectorAll('[data-m]')).forEach(function (el) {
+    var a = atob(el.getAttribute('data-m')).split('').reverse().join('');
+    if (el.tagName === 'A') el.href = 'mailto:' + a + (el.getAttribute('data-q') || '');
+    else el.textContent = a;
+  });
   var tabs = [].slice.call(document.querySelectorAll('button.tab')), panels = [].slice.call(document.querySelectorAll('[data-daypanel]'));
   tabs.forEach(function (t, i) {
     t.addEventListener('click', function () {

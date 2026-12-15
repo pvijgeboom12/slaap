@@ -77,21 +77,24 @@ const legal = [
   { href: s.links?.privacyverklaring || path(lang, 'privacy'), label: t.privacy },
 ].filter((l) => fase1 ? l.href : true);
 const email = s.contact?.email ?? 'info@slaapcongres.nl';
+const kvk: string = String(s.contact?.kvk ?? '').trim();
 const h2 = 'font-family:inherit;font-size:16px;font-weight:700;color:#FFFFFF;letter-spacing:0';
 const col = 'display:flex;flex-direction:column;gap:10px';
 ---
 
 <footer class="night" style="padding:72px 0 32px">
   <div class="wrap">
-    <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:40px">
-      <div style="display:flex;flex-direction:column;gap:16px">
-        <a href={path(lang, 'home')} style="display:inline-flex;align-items:center;min-height:48px;flex:0 0 auto"><img alt={t.home} height="32" src="/assets/slaap2027-logo-donker.svg" style="display:block;width:240px;height:32px" width="240" /></a>
-        <p class="soft" style="font-size:16px;line-height:1.6">{t.about[0]}<br />{congresdatum(lang)}<br />{plaats}</p>
+    <div class="foot-grid">
+      <div style={col}>
+        <a href={path(lang, 'home')} style="display:inline-flex;align-items:center;flex:0 0 auto;margin-top:-4px"><img alt={t.home} height="32" src="/assets/slaap2027-logo-donker.svg" style="display:block;width:220px;height:auto" width="240" /></a>
+        <p class="soft" style="font-size:16px;line-height:1.6;margin-top:6px">{t.about[0]}<br />{congresdatum(lang)}<br />{plaats}</p>
       </div>
       <div style={col}>
         <h2 style={h2}>{t.orgBy}</h2>
         <a class="foot-link" href={path(lang, 'over')}>{t.sscn}</a>
-        <a class="foot-link" href="https://www.jcc-congress.com" rel="noopener">JCC Congress Consultancy &amp; Events</a>
+        <p class="soft" style="font-size:16px">{lang === 'nl' ? 'namens ' : 'on behalf of '}<a class="foot-link" style="text-decoration:underline" href="https://www.nswo.nl/" rel="noopener" target="_blank" title={t.nswo}>NSWO</a>{lang === 'nl' ? ' en ' : ' and '}<a class="foot-link" style="text-decoration:underline" href="https://www.slaapgeneeskundevereniging.nl/" rel="noopener" target="_blank" title={t.svnl}>SVNL</a></p>
+        <p class="soft" style="font-size:15px;margin-top:10px">{t.pco}</p>
+        <a href="https://www.jcc-congress.com" rel="noopener" target="_blank" style="display:inline-flex;width:max-content;margin-top:4px"><img alt="JCC Congress Consultancy & Events" src="/assets/jcc-logo-negatief.svg" width="180" height="48" style="display:block;width:180px;height:auto" loading="lazy" /></a>
       </div>
       <div style={col}>
         <h2 style={h2}>{t.contact}</h2>
@@ -105,7 +108,7 @@ const col = 'display:flex;flex-direction:column;gap:10px';
       </div>
     </div>
     <div class="soft" style="margin-top:56px;padding-top:24px;border-top:1px solid rgba(233,234,244,0.14);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:15px">
-      <span>© Stichting Slaap Congres Nederland 2026</span>
+      <span>© Stichting Slaap Congres Nederland 2026{kvk && <> · <span style="white-space:nowrap">{lang === 'nl' ? 'KvK' : 'Chamber of Commerce'} {kvk}</span></>}</span>
       <div style="display:flex;gap:24px;flex-wrap:wrap">
         {legal.map((l) => <a class="foot-link" href={l.href || '#'}>{l.label}</a>)}
       </div>

@@ -109,3 +109,6 @@ a:hover{color:#0E3F63}
 /* Header op smalle schermen: menuknop blijft in beeld (Annick, 14 dec) */
 @media (max-width:480px){.hdr-row{gap:12px !important}.hdr-logo{width:132px !important;height:auto !important}.hdr-tools{gap:8px !important}.lang-btn{min-width:40px}}
 .header-cta{white-space:nowrap}
+.foot-grid{display:grid;grid-template-columns:1fr;gap:40px}
+@media (min-width:640px){.foot-grid{grid-template-columns:1fr 1fr;gap:48px 40px}}
+@media (min-width:1024px){.foot-grid{grid-template-columns:1.1fr 1.25fr 1fr 0.85fr;gap:48px}}
