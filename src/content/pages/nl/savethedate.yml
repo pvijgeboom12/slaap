@@ -11,6 +11,10 @@ hero:
   knop_symposia_open: Dien een symposium in
   knop_locatie: Bekijk de locatie
   link_locatie: Bekijk de locatie
+  # Knop in de hero (alleen zichtbaar als de call open is) en deadline ernaast
+  knop_hero: Symposium indienen
+  deadline_hero: Indienen t/m 15 februari 2027
+  agenda: Zet in je agenda
 intro:
   titel: Over SLAAP2027
   lead: Op 11 en 12 november 2027 komt het Nederlandse slaapveld opnieuw samen tijdens SLAAP2027. Twee dagen waarin de nieuwste wetenschappelijke inzichten en klinische ontwikkelingen centraal staan, van fundamenteel slaaponderzoek tot diagnostiek en behandeling.

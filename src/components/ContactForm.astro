@@ -17,6 +17,7 @@ const msgs = {
   email: f.fout_email,
   failed: f.fout_verzenden,
   robot: f.fout_spam,
+  sponsoring: f.voorinvul_sponsoring ?? '',
   busy: f.bezig,
   send: f.knop,
   lang,
@@ -34,6 +35,8 @@ const msgs = {
     err.querySelector('p').textContent = msg; err.hidden = false;
     if (focusId) { var el = document.getElementById(focusId); el.setAttribute('aria-invalid', 'true'); el.focus(); }
   };
+  // Voorinvulling vanuit de sponsorpagina (/contact/?onderwerp=sponsoring)
+  try { var ow = new URLSearchParams(location.search).get('onderwerp'); var ta = document.getElementById('f-msg'); if (ow === 'sponsoring' && msgs.sponsoring && ta && !ta.value) ta.value = msgs.sponsoring + '\n\n'; } catch (_) {}
   form.addEventListener('submit', function (e) {
     e.preventDefault();
     ['f-first', 'f-last', 'f-email', 'f-msg'].forEach(function (id) { document.getElementById(id).removeAttribute('aria-invalid'); });

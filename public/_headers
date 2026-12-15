@@ -8,3 +8,11 @@
 
 /_astro/*
   Cache-Control: public, max-age=31536000, immutable
+
+/slaap2027.ics
+  Content-Type: text/calendar; charset=utf-8
+  Content-Disposition: attachment; filename="SLAAP2027.ics"
+
+/en/slaap2027.ics
+  Content-Type: text/calendar; charset=utf-8
+  Content-Disposition: attachment; filename="SLAAP2027.ics"
