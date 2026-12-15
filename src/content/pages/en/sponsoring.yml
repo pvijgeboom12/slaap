@@ -1,16 +1,20 @@
-# Sponsorship page (Annick, 14 December 2026). Block moved from the contact page.
+# Sponsorship page. Text Pieter/Annick 15 December 2026. Sponsorship brochure to follow.
 seo:
   titel: Sponsorship
-  omschrijving: Partner with SLAAP2027 and connect with researchers, clinicians and other professionals from the Dutch sleep community.
+  omschrijving: Become a partner of SLAAP2027 and showcase your organisation to approximately 550 professionals in sleep science and sleep medicine.
 sponsoring:
-  titel: Become a partner
-  tekst: |-
-    SLAAP2027 offers companies and organisations an opportunity to connect with researchers, clinicians and other professionals from across the Dutch sleep community.
-
-    Would you like to showcase your organisation, products or innovations and establish new professional connections?
-  oproep: Our 2027 sponsorship and exhibition packages will be available soon. Please feel free to contact us at
-  oproep_na: " to explore the opportunities."
-  knop: Enquire about sponsorship
+  titel: Become a partner of SLAAP2027
+  tekst: Showcase your organisation to an audience of approximately 550 professionals in sleep science and sleep medicine, including researchers, physicians, psychologists, nurses and sleep technicians.
+  mogelijkheden_titel: Sponsorship opportunities
+  mogelijkheden:
+    - naam: Exhibition
+      tekst: Connect with delegates at your own exhibition stand throughout both congress days.
+    - naam: Brand visibility
+      tekst: Raise your organisation’s profile with logo placement on the congress website, the welcome banner, the screens in the session rooms and in the congress app.
+    - naam: Start-up Corner
+      tekst: An accessible and affordable opportunity for start-ups to showcase their organisation and innovations.
+  oproep: Our sponsorship packages will be available soon. Would you like to be among the first to receive them or discuss the opportunities in advance? Please get in touch.
+  knop: Enquire about sponsorship opportunities
   onderwerp: Sponsorship opportunities SLAAP2027
   formulier_voor: "Prefer a form? "
   formulier_link: Send your question via the contact form

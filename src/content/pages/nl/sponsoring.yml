@@ -1,12 +1,19 @@
-# Pagina Sponsoring (Annick, 14 december 2026). Blok verplaatst van de contactpagina. Later volgt een aparte pagina met de sponsorbrochure.
+# Pagina Sponsoring. Tekst Pieter/Annick 15 december 2026. Later volgt de sponsorbrochure.
 seo:
   titel: Sponsoring
-  omschrijving: Word partner van SLAAP2027 en ontmoet onderzoekers, clinici en andere professionals uit het Nederlandse slaapveld.
+  omschrijving: Word partner van SLAAP2027 en breng je organisatie onder de aandacht van circa 550 professionals uit de slaapwetenschap en slaapgeneeskunde.
 sponsoring:
-  titel: Word partner
-  tekst: SLAAP2027 biedt bedrijven en organisaties de gelegenheid om in contact te komen met onderzoekers, clinici en andere professionals uit het Nederlandse slaapveld. Wil je jouw organisatie, producten of innovaties onder de aandacht brengen en nieuwe contacten leggen?
-  oproep: De sponsor- en exposantenpakketten voor 2027 zijn binnenkort beschikbaar. Neem gerust contact met ons op via
-  oproep_na: " om de mogelijkheden te bespreken."
+  titel: Word partner van SLAAP2027
+  tekst: Breng je organisatie onder de aandacht van circa 550 professionals uit de slaapwetenschap en slaapgeneeskunde, onder wie onderzoekers, artsen, psychologen, verpleegkundigen en slaaplaboranten.
+  mogelijkheden_titel: Sponsormogelijkheden
+  mogelijkheden:
+    - naam: Sponsormarkt
+      tekst: Ontmoet deelnemers op beide congresdagen vanuit je eigen stand.
+    - naam: Zichtbaarheid
+      tekst: Vergroot je naamsbekendheid met je logo op de congreswebsite, de welkomstbanner, de schermen in de congreszalen en in de congresapp.
+    - naam: Start-up Corner
+      tekst: Een laagdrempelige mogelijkheid voor start-ups om hun organisatie en innovaties onder de aandacht te brengen.
+  oproep: De sponsorpakketten zijn binnenkort beschikbaar. Wil je deze als eerste ontvangen of alvast de mogelijkheden bespreken? Neem gerust contact met ons op.
   knop: Informeer naar de sponsormogelijkheden
   onderwerp: Sponsormogelijkheden SLAAP2027
   formulier_voor: "Liever via een formulier? "
