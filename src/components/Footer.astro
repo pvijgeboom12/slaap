@@ -19,7 +19,10 @@ const t = {
     under: 'verenigd in Stichting Slaap Congres Nederland (SSCN)',
     pco: 'Congresorganisatie',
     form: 'Contactformulier',
-    quick: 'Snel naar',
+    quick: 'Het congres',
+    org: 'Organisatie',
+    contact: 'Contact',
+    linkedin: 'Volg ons op LinkedIn',
     register: 'Registreren',
     abstract: 'Abstract indienen',
     hotel: 'Hotelkamer boeken',
@@ -31,14 +34,17 @@ const t = {
     home: 'SLAAP2027, to the homepage',
     about: ['Dutch Sleep Congress'],
     orgBy: 'Organised by',
-    sscn: 'the Dutch Sleep Congress Foundation (SSCN)',
+    sscn: 'Stichting Slaap Congres Nederland (SSCN)',
     sponsoring: 'Sponsorship',
     nswo: 'Dutch Society for Sleep-Wake Research (NSWO)',
     svnl: 'Dutch Society for Sleep Medicine (SVNL)',
     under: 'A joint initiative of NSWO and SVNL, organised by Stichting Slaap Congres Nederland (SSCN).',
     pco: 'Congress management',
     form: 'Contact form',
-    quick: 'Quick links',
+    quick: 'The congress',
+    org: 'Organisation',
+    contact: 'Contact',
+    linkedin: 'Follow us on LinkedIn',
     register: 'Register',
     abstract: 'Submit an abstract',
     hotel: 'Book a hotel room',
@@ -50,12 +56,13 @@ const t = {
 const s = settings();
 const fase1 = site.fase === 1;
 const plaats = [s.congres?.locatie || s.congres?.locatie_kort, s.congres?.plaats].filter(Boolean).join(', ');
+// Fase 1: dezelfde pagina's als het hoofdmenu, plus de call (die in de header als knop staat). Home loopt via het logo.
 const quick = fase1
   ? [
-      { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit symposium proposal' },
+      { href: path(lang, 'over'), label: lang === 'nl' ? 'Over SLAAP2027' : 'About SLAAP2027' },
+      { href: path(lang, 'symposium'), label: lang === 'nl' ? 'Symposium indienen' : 'Submit a symposium' },
       { href: path(lang, 'locatie'), label: lang === 'nl' ? 'Locatie' : 'Venue' },
       { href: path(lang, 'sponsoring'), label: t.sponsoring },
-      { href: path(lang, 'contact'), label: lang === 'nl' ? 'Contact' : 'Contact' },
     ]
   : [
       { href: path(lang, 'registratie'), label: t.register },
@@ -63,6 +70,7 @@ const quick = fase1
       { href: path(lang, 'praktisch', 'hotel'), label: t.hotel },
       { href: path(lang, 'registratie', 'lid-worden'), label: t.member },
     ];
+const linkedin: string = s.links?.linkedin || '';
 // Juridische links pas tonen als ze zijn ingevuld in Instellingen congres
 const legal = [
   { href: s.links?.algemene_voorwaarden, label: t.terms },
@@ -81,18 +89,20 @@ const col = 'display:flex;flex-direction:column;gap:10px';
         <p class="soft" style="font-size:16px;line-height:1.6">{t.about[0]}<br />{congresdatum(lang)}<br />{plaats}</p>
       </div>
       <div style={col}>
-        <h2 style={h2}>{t.orgBy}</h2>
-        <p class="soft" style="font-size:16px">{t.sscn}</p>
-      </div>
-      <div style={col}>
-        <h2 style={h2}>{t.pco}</h2>
-        <a class="foot-link" href="https://www.jcc-congress.com" rel="noopener">JCC Congress Consultancy &amp; Events</a>
-        <a class="foot-link" href={`mailto:${email}`}>{email}</a>
-        <a class="foot-link" href={path(lang, 'contact')}>{t.form}</a>
-      </div>
-      <div style={col}>
         <h2 style={h2}>{t.quick}</h2>
         {quick.map((q) => <a class="foot-link" href={q.href}>{q.label}</a>)}
+      </div>
+      <div style={col}>
+        <h2 style={h2}>{t.org}</h2>
+        <a class="foot-link" href={path(lang, 'over')}>{t.sscn}</a>
+        <p class="soft" style="font-size:15px;margin-top:6px">{t.pco}</p>
+        <a class="foot-link" href="https://www.jcc-congress.com" rel="noopener">JCC Congress Consultancy &amp; Events</a>
+      </div>
+      <div style={col}>
+        <h2 style={h2}>{t.contact}</h2>
+        <a class="foot-link" href={`mailto:${email}`}>{email}</a>
+        <a class="foot-link" href={path(lang, 'contact')}>{t.form}</a>
+        {linkedin && <a class="foot-link" href={linkedin} rel="noopener" style="display:inline-flex;align-items:center;gap:8px"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>{t.linkedin}</a>}
       </div>
     </div>
     <div class="soft" style="margin-top:56px;padding-top:24px;border-top:1px solid rgba(233,234,244,0.14);display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between;font-size:15px">
