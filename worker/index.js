@@ -57,7 +57,7 @@ async function contact(request, env) {
   const message = clean(data.message, 5000);
   const lang = data.lang === 'en' ? 'en' : 'nl';
 
-  if (!first || !last || !EMAIL.test(email)) return json({ ok: false, error: 'validation' }, 422);
+  if (!first || !last || !message || !EMAIL.test(email)) return json({ ok: false, error: 'validation' }, 422);
 
   if (env.TURNSTILE_SECRET) {
     const ok = await verifyTurnstile(String(data['cf-turnstile-response'] || ''), env.TURNSTILE_SECRET, request.headers.get('CF-Connecting-IP'));
@@ -75,7 +75,7 @@ async function contact(request, env) {
     `Organisatie: ${org || '-'}`,
     `Taal website: ${lang.toUpperCase()}`,
     '',
-    message || '(geen bericht)',
+    message,
     '',
     '--',
     'Verstuurd via het contactformulier op slaapcongres.nl. Beantwoorden gaat rechtstreeks naar de afzender.',
