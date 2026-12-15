@@ -110,6 +110,7 @@ content:
         type: object
         fields:
           - { name: email, label: E-mailadres congresorganisatie, type: string, required: true }
+          - { name: kvk, label: KvK-nummer SSCN (footer; leeg = niet getoond), type: string }
           - { name: sponsoring_contactpersoon, label: Contactpersoon sponsoring, type: string }
           - { name: sponsoring_email, label: E-mailadres sponsoring (leeg = alleen contactformulier), type: string }
 

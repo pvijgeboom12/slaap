@@ -66,6 +66,8 @@ links:
 
 contact:
   email: info@slaapcongres.nl
+  # KvK-nummer Stichting Slaap Congres Nederland (footer). Leeg = niet getoond.
+  kvk: '65555937'
   sponsoring_contactpersoon:
   # Leeg = de sponsoroproep verwijst alleen naar het contactformulier
   sponsoring_email: info@slaapcongres.nl
