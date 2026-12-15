@@ -3,6 +3,19 @@ import { defineConfig } from 'astro/config';
 import sitemap from '@astrojs/sitemap';
 import { appendFileSync } from 'node:fs';
 import { site } from './src/lib/site.ts';
+import { routes } from './src/i18n/routes.ts';
+
+/** hreflang-paren voor de sitemap uit routes.ts (ook als NL- en EN-pad verschillen). */
+const alternates = new Map();
+for (const r of Object.values(routes)) {
+  const links = [
+    { lang: 'nl-NL', url: new URL(r.nl, site.url).href },
+    { lang: 'en-GB', url: new URL(r.en, site.url).href },
+    { lang: 'x-default', url: new URL(r.nl, site.url).href },
+  ];
+  alternates.set(new URL(r.nl, site.url).href, links);
+  alternates.set(new URL(r.en, site.url).href, links);
+}
 
 /**
  * Eén schakelaar voor indexeren: `indexable` in src/lib/site.ts.
@@ -33,8 +46,11 @@ export default defineConfig({
   },
   integrations: [
     sitemap({
-      i18n: { defaultLocale: 'nl', locales: { nl: 'nl-NL', en: 'en-GB' } },
       filter: (page) => !page.includes('/404'),
+      serialize: (item) => {
+        const links = alternates.get(item.url);
+        return links ? { ...item, links } : item;
+      },
     }),
     robotsHeaders,
   ],

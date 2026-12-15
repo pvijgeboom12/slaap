@@ -23,7 +23,8 @@ const { lang, page, title, description = '', ogImage, noindex = false } = Astro.
 const alt = routes[page];
 const canonical = new URL(alt[lang], site.url).href;
 const fullTitle = `SLAAP2027 | ${title}`;
-const og = ogImage ? await ogFoto(ogImage) : "/assets/slaap2027-og.png";
+const og = (ogImage && (await ogFoto(ogImage))) || { src: '/assets/slaap2027-og.png', width: 1200, height: 630 };
+const ogAlt = lang === 'nl' ? 'SLAAP2027, Slaapcongres Nederland, 11 en 12 november 2027' : 'SLAAP2027, Dutch Sleep Congress, 11 and 12 November 2027';
 ---
 
 <!doctype html>
@@ -50,8 +51,13 @@ const og = ogImage ? await ogFoto(ogImage) : "/assets/slaap2027-og.png";
     {description && <meta property="og:description" content={description} />}
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={lang === 'nl' ? 'nl_NL' : 'en_GB'} />
-    {og && <meta property="og:image" content={new URL(og, site.url).href} />}
-    {og && <meta name="twitter:card" content="summary_large_image" />}
+    <meta property="og:image" content={new URL(og.src, site.url).href} />
+    <meta property="og:image:width" content={String(og.width)} />
+    <meta property="og:image:height" content={String(og.height)} />
+    <meta property="og:image:alt" content={ogAlt} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={fullTitle} />
+    {description && <meta name="twitter:description" content={description} />}
     <slot name="head" />
     {
       import.meta.env.PROD && site.cfAnalyticsToken && (
