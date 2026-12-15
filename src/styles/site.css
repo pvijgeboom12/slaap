@@ -112,3 +112,5 @@ a:hover{color:#0E3F63}
 .foot-grid{display:grid;grid-template-columns:1fr;gap:40px}
 @media (min-width:640px){.foot-grid{grid-template-columns:1fr 1fr;gap:48px 40px}}
 @media (min-width:1024px){.foot-grid{grid-template-columns:1.1fr 1.25fr 1fr 0.85fr;gap:48px}}
+.sfeer-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (min-width:900px){.sfeer-grid{grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}}

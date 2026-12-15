@@ -25,3 +25,9 @@
     });
   });
 })();
+
+// Footer: jaartal altijd actueel, ook zonder nieuwe build
+(function () {
+  var y = String(new Date().getFullYear());
+  document.querySelectorAll('[data-jaar]').forEach(function (el) { if (el.textContent !== y) el.textContent = y; });
+})();
