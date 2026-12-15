@@ -25,7 +25,8 @@ bereikbaarheid:
       tekst: Vanaf station Eindhoven Centraal rijdt bus 19/319 naar NH Koningshof. De rit duurt ongeveer 15 minuten.
     - titel: Vanaf Eindhoven Airport
       tekst: Vanaf Eindhoven Airport reis je met het openbaar vervoer via Eindhoven of met een taxi naar NH Koningshof. De taxirit duurt doorgaans ongeveer 15 minuten, afhankelijk van het verkeer.
-  toegankelijk: De congreslocatie is goed toegankelijk voor bezoekers met een beperking.
+  # Leeg = zin over toegankelijkheid niet tonen (Pieter, 15 dec 2026)
+  toegankelijk: ""
 # Parkeren: nog niets over kosten. Zodra bevestigd bij "Met de auto" toevoegen: "Parkeren is voor congresdeelnemers inbegrepen."
 # Overnachten: zodra de congresprijzen bekend zijn bij "volgt": "Binnenkort vind je hier meer informatie over het reserveren van een hotelkamer tegen het speciale congrestarief."
 overnachten:
