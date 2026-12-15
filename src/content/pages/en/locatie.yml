@@ -13,7 +13,8 @@ fotos:
     alt: Entrance of NH Conference Centre Koningshof
 adres:
   titel: Address
-  website: "[Visit the hotel website](https://www.nh-hotels.com/en/hotel/nh-eindhoven-conference-centre-koningshof)"
+  website_knop: Visit venue website
+  website_url: https://www.nh-hotels.com/en/hotel/nh-eindhoven-conference-centre-koningshof
   knop: Plan your route
   kaart_titel: Map of NH Conference Centre Koningshof
 bereikbaarheid:
