@@ -434,8 +434,11 @@ content:
       - name: titel
         label: Titel
         type: string
-      - name: website
-        label: Link naar hotelwebsite (bij adres)
+      - name: website_knop
+        label: Tekst knop hotelwebsite (naast Plan je route)
+        type: string
+      - name: website_url
+        label: Link hotelwebsite (leeg = geen knop)
         type: string
       - name: knop
         label: Knop
@@ -527,8 +530,11 @@ content:
       - name: titel
         label: Titel
         type: string
-      - name: website
-        label: Link naar hotelwebsite (bij adres)
+      - name: website_knop
+        label: Tekst knop hotelwebsite (naast Plan je route)
+        type: string
+      - name: website_url
+        label: Link hotelwebsite (leeg = geen knop)
         type: string
       - name: knop
         label: Knop
